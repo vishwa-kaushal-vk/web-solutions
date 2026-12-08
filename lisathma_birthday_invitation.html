@@ -3,13 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lisathma's 21st Floral Birthday Celebration | Dec 12, 2026</title>
+    <title>Lisathma's 21st Birthday Celebration | Dec 12, 2026</title>
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Google Fonts: Cormorant Garamond, Playfair Display & Plus Jakarta Sans -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <!-- Lucide Icons -->
     <script src="https://unpkg.com/lucide@latest"></script>
 
@@ -24,7 +24,7 @@
                     },
                     colors: {
                         pearl: '#FCFAFF',
-                        alabaster: '#F6F2FB',
+                        alabaster: '#F8F5FC',
                         lilac: {
                             50: '#FAF5FF',
                             100: '#F3E8FF',
@@ -37,21 +37,19 @@
                             800: '#6B21A8',
                             900: '#581C87',
                         },
-                        wisteria: {
-                            50: '#F5F3FF',
-                            100: '#EDE9FE',
-                            200: '#DDD6FE',
-                            600: '#7C3AED',
-                            800: '#5B21B6',
+                        amethyst: {
+                            500: '#7C3AED',
+                            600: '#6D28D9',
+                            700: '#5B21B6',
+                            800: '#4C1D95',
                         },
-                        orchid: '#86198F',
-                        plum: '#2E1065',
+                        obsidian: '#1E1B2E',
                     },
                     animation: {
                         'sway-slow': 'sway 7s ease-in-out infinite',
                         'sway-reverse': 'swayReverse 8s ease-in-out infinite',
                         'pulse-soft': 'pulseSoft 3s ease-in-out infinite',
-                        'shimmer': 'shimmer 3.5s linear infinite',
+                        'spin-slow': 'spin 22s linear infinite',
                     },
                     keyframes: {
                         sway: {
@@ -65,10 +63,6 @@
                         pulseSoft: {
                             '0%, 100%': { transform: 'scale(1)' },
                             '50%': { transform: 'scale(1.04)' },
-                        },
-                        shimmer: {
-                            '0%': { backgroundPosition: '0% 50%' },
-                            '100%': { backgroundPosition: '200% 50%' },
                         }
                     }
                 }
@@ -77,44 +71,44 @@
     </script>
 
     <style>
-        /* Luminous White & Pastel Purple Watercolor Silk Backdrop */
+        /* Pure White & Royal Lavender Silk Background */
         body {
             background-color: #FCFAFF;
             background-image: 
-                radial-gradient(circle at 10% 12%, rgba(233, 213, 255, 0.72) 0%, transparent 45%),
-                radial-gradient(circle at 90% 15%, rgba(221, 214, 254, 0.65) 0%, transparent 48%),
-                radial-gradient(circle at 85% 85%, rgba(243, 232, 255, 0.85) 0%, transparent 48%),
-                radial-gradient(circle at 12% 88%, rgba(237, 233, 254, 0.75) 0%, transparent 45%);
+                radial-gradient(circle at 12% 14%, rgba(233, 213, 255, 0.72) 0%, transparent 45%),
+                radial-gradient(circle at 88% 18%, rgba(243, 232, 255, 0.85) 0%, transparent 48%),
+                radial-gradient(circle at 82% 84%, rgba(216, 180, 254, 0.55) 0%, transparent 45%),
+                radial-gradient(circle at 16% 85%, rgba(255, 255, 255, 0.95) 0%, transparent 45%);
         }
 
         .purple-card-shadow {
             box-shadow: 
                 0 28px 65px -15px rgba(107, 33, 168, 0.16),
-                0 12px 28px -10px rgba(124, 58, 237, 0.10),
+                0 12px 28px -10px rgba(88, 28, 135, 0.10),
                 inset 0 0 0 1px rgba(255, 255, 255, 0.95);
         }
 
-        .amethyst-seal-glow {
+        .wax-seal-glow {
             box-shadow: 
-                0 14px 34px rgba(107, 33, 168, 0.42),
-                inset 0 2px 7px rgba(255, 255, 255, 0.65),
-                inset 0 -5px 10px rgba(59, 7, 100, 0.55);
+                0 14px 34px rgba(126, 34, 206, 0.42),
+                inset 0 2px 6px rgba(255, 255, 255, 0.65),
+                inset 0 -4px 10px rgba(76, 29, 149, 0.5);
         }
 
-        /* 3D Parallax Stage */
-        #parallax-stage {
-            perspective: 1200px;
+        /* 3D Parallax Tilt Container */
+        #tilt-stage {
+            perspective: 1400px;
         }
-        #parallax-card {
+        #tilt-card {
             transform-style: preserve-3d;
             transition: transform 0.18s cubic-bezier(0.22, 1, 0.36, 1);
             will-change: transform;
         }
-        .depth-layer-1 {
+        .parallax-layer-1 {
             transform: translateZ(18px);
         }
-        .depth-layer-2 {
-            transform: translateZ(32px);
+        .parallax-layer-2 {
+            transform: translateZ(34px);
         }
 
         /* Envelope Reveal Transitions */
@@ -135,7 +129,7 @@
             transform: translateY(0) scale(1);
         }
 
-        /* Horizontal Scroll-Snap Hide Scrollbar for 21 Chapters Strip */
+        /* Hide Scrollbar for Horizontal 21 Chapters Strip */
         .no-scrollbar::-webkit-scrollbar {
             display: none;
         }
@@ -143,266 +137,224 @@
             -ms-overflow-style: none;
             scrollbar-width: none;
         }
-
-        /* Scratch-off Canvas Touch Lock while scratching */
-        #scratch-canvas {
-            touch-action: none;
-            cursor: crosshair;
-        }
     </style>
 </head>
-<body class="text-plum font-sans antialiased selection:bg-lilac-200 selection:text-lilac-900 min-h-screen flex flex-col justify-between overflow-x-hidden relative">
+<body class="text-obsidian font-sans antialiased selection:bg-lilac-200 selection:text-lilac-900 min-h-screen flex flex-col justify-between overflow-x-hidden relative">
 
-    <!-- Interactive Tap-to-Bloom & Floating Petals Canvas -->
+    <!-- Interactive Tap-to-Bloom & Falling Petals Canvas -->
     <canvas id="petal-canvas" class="fixed inset-0 pointer-events-none z-30"></canvas>
+
+    <!-- Top-Left Ambient Chime Audio Toggle -->
+    <div class="fixed top-4 left-4 z-40">
+        <button id="audio-toggle-btn" type="button" aria-label="Toggle celebration chimes"
+            class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-white/90 hover:bg-lilac-50 border border-lilac-200 text-lilac-800 text-xs font-semibold shadow-sm backdrop-blur-md transition-all cursor-pointer">
+            <i id="audio-icon" data-lucide="volume-2" class="w-4 h-4 text-lilac-600"></i>
+            <span id="audio-label" class="hidden sm:inline">Chimes On</span>
+        </button>
+    </div>
 
     <!-- Custom Toast Banner -->
     <div id="toast-container" class="fixed top-4 right-4 z-50 flex flex-col gap-2 max-w-sm w-full pointer-events-none px-4 sm:px-0"></div>
 
-    <!-- Floating Top-Right Pro Controls: Audio Chimes & Mobile 3D Gyroscope -->
-    <div class="fixed top-4 left-4 z-30 flex items-center gap-2">
-        <button id="sound-toggle-btn" type="button" aria-label="Toggle botanical harp chimes"
-            class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-white/90 hover:bg-lilac-50 border border-lilac-200 text-lilac-800 text-xs font-semibold shadow-sm backdrop-blur-md transition-all cursor-pointer">
-            <i id="sound-icon" data-lucide="volume-2" class="w-3.5 h-3.5 text-lilac-600"></i>
-            <span id="sound-label">Chimes On</span>
-        </button>
-
-        <button id="gyro-toggle-btn" type="button" aria-label="Enable 3D motion tilt"
-            class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-white/90 hover:bg-lilac-50 border border-lilac-200 text-lilac-800 text-xs font-semibold shadow-sm backdrop-blur-md transition-all cursor-pointer">
-            <i data-lucide="compass" class="w-3.5 h-3.5 text-lilac-600"></i>
-            <span id="gyro-label">3D Tilt</span>
-        </button>
-    </div>
-
-    <!-- Corner Purple & White Botanical Garden Artwork (Parallax Depth Frame) -->
-    <div id="bg-floral-frame" class="fixed inset-0 pointer-events-none z-0 overflow-hidden transition-transform duration-200 ease-out">
-        <!-- Top-Left Royal Purple Peony, White Jasmine & Lavender Sprig Bouquet -->
-        <svg class="absolute -top-6 -left-6 w-60 sm:w-80 md:w-[400px] h-auto animate-sway-slow opacity-95" viewBox="0 0 380 350" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <!-- Silver-Sage & Lilac Leaves -->
-            <path d="M12 185C54 142 115 122 172 132C130 168 68 188 12 185Z" fill="#DDD6FE" opacity="0.8"/>
-            <path d="M125 10C120 68 136 128 172 170C182 112 166 52 125 10Z" fill="#E9D5FF" opacity="0.75"/>
-            <path d="M25 250C78 214 140 208 192 224C145 255 82 260 25 250Z" fill="#F3E8FF" opacity="0.9"/>
-            <path d="M188 5C194 58 224 104 265 130C255 78 228 32 188 5Z" fill="#C4B5FD" opacity="0.5"/>
-            <!-- Delicate Botanical Vine -->
-            <path d="M15 20C98 88 170 155 232 242" stroke="#7E22CE" stroke-width="1.75" stroke-linecap="round" opacity="0.28"/>
-
-            <!-- Large Royal Lavender & Amethyst Peony -->
-            <g transform="translate(92, 92)">
-                <circle cx="0" cy="0" r="60" fill="#F3E8FF"/>
-                <ellipse cx="-24" cy="-20" rx="36" ry="28" transform="rotate(-25 -24 -20)" fill="#E9D5FF"/>
-                <ellipse cx="26" cy="-16" rx="36" ry="26" transform="rotate(25 26 -16)" fill="#DDD6FE"/>
-                <ellipse cx="-20" cy="24" rx="34" ry="26" transform="rotate(20 -20 24)" fill="#C084FC" opacity="0.55"/>
-                <ellipse cx="22" cy="22" rx="34" ry="26" transform="rotate(-20 22 22)" fill="#A855F7" opacity="0.45"/>
-                <circle cx="0" cy="0" r="24" fill="#9333EA" opacity="0.4"/>
-                <circle cx="0" cy="0" r="11" fill="#FFFFFF"/>
-                <circle cx="-4" cy="-3" r="2.5" fill="#7E22CE"/>
-                <circle cx="4" cy="2" r="2.5" fill="#7E22CE"/>
-                <circle cx="2" cy="-5" r="2" fill="#A855F7"/>
+    <!-- Corner Purple & White Floral Artwork (Parallax Depth Frame) -->
+    <div id="floral-parallax-bg" class="fixed inset-0 pointer-events-none z-0 overflow-hidden transition-transform duration-200 ease-out">
+        <!-- Top-Left Lilac Peony, White Jasmine & Lavender Bouquet -->
+        <svg class="absolute -top-6 -left-6 w-56 sm:w-80 md:w-96 h-auto animate-sway-slow opacity-95" viewBox="0 0 360 340" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- Silver-Lavender Leaves -->
+            <path d="M10 180C50 140 110 120 165 130C125 165 65 185 10 180Z" fill="#E9D5FF" opacity="0.85"/>
+            <path d="M120 10C115 65 130 125 165 165C175 110 160 50 120 10Z" fill="#D8B4FE" opacity="0.65"/>
+            <path d="M25 245C75 210 135 205 185 220C140 250 80 255 25 245Z" fill="#F3E8FF" opacity="0.9"/>
+            <path d="M180 5C185 55 215 100 255 125C245 75 220 30 180 5Z" fill="#E9D5FF" opacity="0.7"/>
+            <path d="M15 20C95 85 165 150 225 235" stroke="#7E22CE" stroke-width="1.8" stroke-linecap="round" opacity="0.3"/>
+            <!-- Large Royal Purple & Lilac Peony -->
+            <g transform="translate(85, 85)">
+                <circle cx="0" cy="0" r="56" fill="#F3E8FF"/>
+                <ellipse cx="-22" cy="-18" rx="34" ry="26" transform="rotate(-25 -22 -18)" fill="#E9D5FF"/>
+                <ellipse cx="24" cy="-15" rx="34" ry="25" transform="rotate(25 24 -15)" fill="#E9D5FF"/>
+                <ellipse cx="-18" cy="22" rx="32" ry="24" transform="rotate(20 -18 22)" fill="#D8B4FE" opacity="0.8"/>
+                <ellipse cx="20" cy="20" rx="32" ry="24" transform="rotate(-20 20 20)" fill="#D8B4FE" opacity="0.8"/>
+                <circle cx="0" cy="0" r="24" fill="#A855F7" opacity="0.5"/>
+                <circle cx="0" cy="0" r="10" fill="#FFFFFF"/>
+                <circle cx="0" cy="0" r="5" fill="#7E22CE"/>
             </g>
-
-            <!-- Crisp White Jasmine / Gardenia Blossom -->
-            <g transform="translate(196, 58)">
-                <circle cx="0" cy="-19" r="17" fill="#FFFFFF"/>
-                <circle cx="18" cy="-6" r="17" fill="#FAF5FF"/>
-                <circle cx="11" cy="16" r="17" fill="#FFFFFF"/>
-                <circle cx="-11" cy="16" r="17" fill="#FAF5FF"/>
-                <circle cx="-18" cy="-6" r="17" fill="#FFFFFF"/>
+            <!-- Pure White Blossom -->
+            <g transform="translate(185, 55)">
+                <circle cx="0" cy="-18" r="16" fill="#FFFFFF" stroke="#E9D5FF" stroke-width="1"/>
+                <circle cx="17" cy="-5" r="16" fill="#FAF5FF" stroke="#E9D5FF" stroke-width="1"/>
+                <circle cx="11" cy="15" r="16" fill="#FFFFFF" stroke="#E9D5FF" stroke-width="1"/>
+                <circle cx="-11" cy="15" r="16" fill="#FAF5FF" stroke="#E9D5FF" stroke-width="1"/>
+                <circle cx="-17" cy="-5" r="16" fill="#FFFFFF" stroke="#E9D5FF" stroke-width="1"/>
                 <circle cx="0" cy="0" r="8" fill="#C084FC"/>
-                <circle cx="0" cy="0" r="3.5" fill="#FFFFFF"/>
             </g>
-
-            <!-- Violet Wildflower Sprig -->
-            <g transform="translate(48, 205)">
-                <circle cx="0" cy="0" r="13" fill="#DDD6FE"/>
-                <circle cx="15" cy="-11" r="11" fill="#FFFFFF"/>
-                <circle cx="13" cy="13" r="12" fill="#C084FC" opacity="0.65"/>
-                <circle cx="5" cy="2" r="4.5" fill="#6B21A8" opacity="0.65"/>
+            <!-- Lavender Wildflower Sprig -->
+            <g transform="translate(45, 195)">
+                <circle cx="0" cy="0" r="12" fill="#E9D5FF"/>
+                <circle cx="14" cy="-10" r="10" fill="#FFFFFF"/>
+                <circle cx="12" cy="12" r="11" fill="#D8B4FE" opacity="0.8"/>
+                <circle cx="5" cy="2" r="4" fill="#7E22CE" opacity="0.7"/>
             </g>
         </svg>
 
-        <!-- Bottom-Right Lush Purple & White Floral Arrangement -->
-        <svg class="absolute -bottom-8 -right-8 w-64 sm:w-80 md:w-[430px] h-auto animate-sway-reverse opacity-95" viewBox="0 0 390 370" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <path d="M368 175C316 220 250 240 188 230C234 190 300 170 368 175Z" fill="#DDD6FE" opacity="0.8"/>
-            <path d="M245 358C250 296 234 230 194 184C184 246 200 312 245 358Z" fill="#E9D5FF" opacity="0.75"/>
-            <path d="M352 104C296 140 230 145 178 130C224 100 290 95 352 104Z" fill="#F3E8FF" opacity="0.9"/>
-            <path d="M362 348C280 276 208 205 142 118" stroke="#7E22CE" stroke-width="1.75" stroke-linecap="round" opacity="0.28"/>
-
-            <!-- Large Orchid & Lilac Peony -->
-            <g transform="translate(282, 272)">
-                <circle cx="0" cy="0" r="64" fill="#F3E8FF"/>
-                <ellipse cx="-25" cy="-22" rx="38" ry="28" transform="rotate(-25 -25 -22)" fill="#E9D5FF"/>
-                <ellipse cx="26" cy="-18" rx="38" ry="26" transform="rotate(25 26 -18)" fill="#DDD6FE"/>
-                <ellipse cx="-20" cy="24" rx="35" ry="26" transform="rotate(20 -20 24)" fill="#C084FC" opacity="0.55"/>
-                <ellipse cx="22" cy="22" rx="35" ry="26" transform="rotate(-20 22 22)" fill="#9333EA" opacity="0.4"/>
-                <circle cx="0" cy="0" r="25" fill="#7E22CE" opacity="0.35"/>
+        <!-- Bottom-Right Purple & White Floral Arrangement -->
+        <svg class="absolute -bottom-8 -right-8 w-60 sm:w-80 md:w-[420px] h-auto animate-sway-reverse opacity-95" viewBox="0 0 380 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M360 170C310 215 245 235 185 225C230 185 295 165 360 170Z" fill="#E9D5FF" opacity="0.8"/>
+            <path d="M240 350C245 290 230 225 190 180C180 240 195 305 240 350Z" fill="#D8B4FE" opacity="0.65"/>
+            <path d="M345 100C290 135 225 140 175 125C220 95 285 90 345 100Z" fill="#F3E8FF" opacity="0.9"/>
+            <path d="M355 340C275 270 205 200 140 115" stroke="#7E22CE" stroke-width="1.8" stroke-linecap="round" opacity="0.3"/>
+            <!-- Large Amethyst & Lilac Peony -->
+            <g transform="translate(275, 265)">
+                <circle cx="0" cy="0" r="62" fill="#F3E8FF"/>
+                <ellipse cx="-24" cy="-20" rx="36" ry="28" transform="rotate(-25 -24 -20)" fill="#E9D5FF"/>
+                <ellipse cx="26" cy="-16" rx="36" ry="26" transform="rotate(25 26 -16)" fill="#E9D5FF"/>
+                <ellipse cx="-20" cy="24" rx="34" ry="26" transform="rotate(20 -20 24)" fill="#D8B4FE" opacity="0.85"/>
+                <ellipse cx="22" cy="22" rx="34" ry="26" transform="rotate(-20 22 22)" fill="#D8B4FE" opacity="0.85"/>
+                <circle cx="0" cy="0" r="26" fill="#9333EA" opacity="0.45"/>
                 <circle cx="0" cy="0" r="12" fill="#FFFFFF"/>
-                <circle cx="-4" cy="-3" r="2.5" fill="#6B21A8"/>
-                <circle cx="4" cy="3" r="2.5" fill="#6B21A8"/>
+                <circle cx="0" cy="0" r="5.5" fill="#6B21A8"/>
             </g>
-
-            <!-- Pure White Daisy -->
-            <g transform="translate(178, 298)">
-                <ellipse cx="0" cy="-21" rx="8.5" ry="19" fill="#FFFFFF"/>
-                <ellipse cx="0" cy="21" rx="8.5" ry="19" fill="#FFFFFF"/>
-                <ellipse cx="-21" cy="0" rx="19" ry="8.5" fill="#FFFFFF"/>
-                <ellipse cx="21" cy="0" rx="19" ry="8.5" fill="#FFFFFF"/>
-                <ellipse cx="-15" cy="-15" rx="8.5" ry="17" transform="rotate(-45 -15 -15)" fill="#FAF5FF"/>
-                <ellipse cx="15" cy="15" rx="8.5" ry="17" transform="rotate(-45 15 15)" fill="#FAF5FF"/>
-                <ellipse cx="15" cy="-15" rx="8.5" ry="17" transform="rotate(45 15 -15)" fill="#FAF5FF"/>
-                <ellipse cx="-15" cy="15" rx="8.5" ry="17" transform="rotate(45 -15 15)" fill="#FAF5FF"/>
+            <!-- Crisp White Daisy -->
+            <g transform="translate(175, 290)">
+                <ellipse cx="0" cy="-20" rx="8" ry="18" fill="#FFFFFF" stroke="#E9D5FF" stroke-width="0.8"/>
+                <ellipse cx="0" cy="20" rx="8" ry="18" fill="#FFFFFF" stroke="#E9D5FF" stroke-width="0.8"/>
+                <ellipse cx="-20" cy="0" rx="18" ry="8" fill="#FFFFFF" stroke="#E9D5FF" stroke-width="0.8"/>
+                <ellipse cx="20" cy="0" rx="18" ry="8" fill="#FFFFFF" stroke="#E9D5FF" stroke-width="0.8"/>
+                <ellipse cx="-14" cy="-14" rx="8" ry="16" transform="rotate(-45 -14 -14)" fill="#FAF5FF"/>
+                <ellipse cx="14" cy="14" rx="8" ry="16" transform="rotate(-45 14 14)" fill="#FAF5FF"/>
+                <ellipse cx="14" cy="-14" rx="8" ry="16" transform="rotate(45 14 -14)" fill="#FAF5FF"/>
+                <ellipse cx="-14" cy="14" rx="8" ry="16" transform="rotate(45 -14 14)" fill="#FAF5FF"/>
                 <circle cx="0" cy="0" r="10" fill="#A855F7"/>
-                <circle cx="0" cy="0" r="4" fill="#FFFFFF"/>
             </g>
-
             <!-- Lavender Cluster -->
-            <g transform="translate(322, 160)">
-                <circle cx="0" cy="0" r="15" fill="#DDD6FE"/>
-                <circle cx="-17" cy="12" r="12" fill="#FFFFFF"/>
-                <circle cx="-12" cy="-15" r="11" fill="#C084FC" opacity="0.65"/>
-                <circle cx="-4" cy="0" r="4.5" fill="#7E22CE" opacity="0.6"/>
+            <g transform="translate(315, 155)">
+                <circle cx="0" cy="0" r="14" fill="#E9D5FF"/>
+                <circle cx="-16" cy="12" r="12" fill="#FFFFFF"/>
+                <circle cx="-12" cy="-14" r="11" fill="#D8B4FE" opacity="0.85"/>
+                <circle cx="-4" cy="0" r="4.5" fill="#7E22CE" opacity="0.65"/>
             </g>
         </svg>
     </div>
 
-    <!-- Interactive Amethyst "21" Wax-Seal Envelope Reveal Overlay -->
+    <!-- Interactive 3D Pressed-Flower "21" Wax-Seal Envelope Reveal Overlay -->
     <div id="envelope-overlay" class="fixed inset-0 z-40 flex items-center justify-center bg-pearl/95 backdrop-blur-xl p-4">
-        <div class="max-w-md w-full rounded-[2.25rem] bg-gradient-to-b from-white via-lilac-50/70 to-wisteria-50/80 border border-lilac-200 p-8 sm:p-10 text-center purple-card-shadow relative overflow-hidden">
-            <!-- Delicate Botanical Crest -->
+        <div class="max-w-md w-full rounded-[2.25rem] bg-gradient-to-b from-white via-lilac-50/80 to-white border border-lilac-200 p-8 sm:p-10 text-center purple-card-shadow relative overflow-hidden">
+            <!-- Milestone Badge -->
             <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white border border-lilac-200 text-lilac-800 text-xs font-semibold tracking-widest uppercase mb-5 shadow-sm">
-                <i data-lucide="sparkles" class="w-3.5 h-3.5 text-lilac-600"></i>
+                <i data-lucide="crown" class="w-3.5 h-3.5 text-lilac-600"></i>
                 <span>21st Milestone Invitation</span>
             </div>
 
-            <p id="envelope-recipient-label" class="hidden font-botanical italic text-xl text-plum mb-1">
+            <p id="envelope-recipient-label" class="hidden font-botanical italic text-xl text-lilac-900 mb-1">
                 Specially Prepared For <span id="envelope-guest-name" class="font-bold text-lilac-700 underline decoration-lilac-300 underline-offset-4"></span>
             </p>
 
-            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-plum leading-tight">
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-obsidian leading-tight">
                 Lisathma's<br>
-                <span class="font-botanical italic font-bold text-lilac-700 text-4xl sm:text-5xl">21st Birthday Garden</span>
+                <span class="font-botanical italic font-semibold text-lilac-700 text-4xl sm:text-5xl">21st Birthday</span>
             </h2>
             <p class="text-xs sm:text-sm text-slate-600 mt-3 max-w-xs mx-auto leading-relaxed">
                 Saturday, December 12, 2026 • 12:00 PM (Noon)<br>
                 At Our Home
             </p>
 
-            <!-- Interactive Pressed-Flower "21" Amethyst Wax Seal Button -->
+            <!-- Interactive Purple "21" Wax Seal Button -->
             <div class="mt-8 mb-3 flex flex-col items-center">
-                <button id="open-seal-btn" type="button" aria-label="Tap 21 wax seal to open invitation"
-                    class="group relative w-28 h-28 rounded-full bg-gradient-to-br from-lilac-500 via-lilac-700 to-plum amethyst-seal-glow flex items-center justify-center text-white transition-all duration-500 hover:scale-105 active:scale-95 animate-pulse-soft cursor-pointer">
+                <button id="open-seal-btn" type="button" aria-label="Tap 21st wax seal to open invitation"
+                    class="group relative w-28 h-28 rounded-full bg-gradient-to-br from-lilac-500 via-lilac-700 to-amethyst-800 wax-seal-glow flex items-center justify-center text-white transition-all duration-500 hover:scale-105 active:scale-95 animate-pulse-soft cursor-pointer">
                     <!-- Outer Wax Rim -->
                     <span class="absolute inset-2 rounded-full border-2 border-dashed border-white/60 group-hover:rotate-45 transition-transform duration-700"></span>
-                    <!-- Embossed "21" Monogram & Blossom -->
-                    <div class="flex flex-col items-center">
-                        <i data-lucide="flower-2" class="w-5 h-5 text-lilac-200 mb-0.5"></i>
-                        <span class="font-serif text-3xl font-extrabold tracking-tight text-white leading-none">21</span>
+                    <!-- Embossed 21 Crest -->
+                    <div class="flex flex-col items-center leading-none">
+                        <i data-lucide="sparkles" class="w-4 h-4 text-lilac-200 mb-0.5"></i>
+                        <span class="font-serif text-3xl font-bold tracking-tight text-white">21</span>
+                        <span class="text-[9px] uppercase tracking-[0.2em] text-lilac-200 mt-0.5">Lisathma</span>
                     </div>
                 </button>
                 <span class="mt-4 text-xs font-semibold uppercase tracking-[0.2em] text-lilac-800 flex items-center gap-1.5">
-                    <i data-lucide="sparkles" class="w-3.5 h-3.5 text-lilac-600"></i>
-                    <span>Tap Seal to Bloom Open</span>
+                    <i data-lucide="hand" class="w-3.5 h-3.5"></i>
+                    <span>Tap Seal to Open</span>
                 </span>
             </div>
         </div>
     </div>
 
-    <!-- Main 3D Parallax Invitation Card Container -->
-    <main id="main-invitation" class="relative z-10 max-w-3xl mx-auto w-full px-4 sm:px-6 pt-14 sm:pt-12 pb-8 opacity-0 translate-y-6 scale-[0.98]">
-        <div id="parallax-stage">
-            <!-- Central White & Purple Silk Botanical Card -->
-            <article id="parallax-card" class="relative rounded-[2.25rem] bg-white/90 backdrop-blur-xl border border-lilac-200/90 p-6 sm:p-12 purple-card-shadow overflow-hidden text-center">
+    <!-- Main Invitation Card Content with 3D Parallax Tilt -->
+    <main id="main-invitation" class="relative z-10 max-w-3xl mx-auto w-full px-4 sm:px-6 py-8 sm:py-12 opacity-0 translate-y-6 scale-[0.98]">
+        <div id="tilt-stage">
+            <article id="tilt-card" class="relative rounded-[2.5rem] bg-white/90 backdrop-blur-xl border border-lilac-200/90 p-6 sm:p-12 purple-card-shadow overflow-hidden text-center">
                 
-                <!-- Inner Silver-Lilac Double Border -->
-                <div class="absolute inset-3 sm:inset-4 rounded-[1.75rem] border border-lilac-200/80 pointer-events-none"></div>
+                <!-- Inner Royal Silver-Lavender Double Border -->
+                <div class="absolute inset-3 sm:inset-4 rounded-[2rem] border border-lilac-200/80 pointer-events-none"></div>
 
-                <!-- Top Floral Crown & Luminous "21" Medallion Crest -->
-                <div class="flex flex-col items-center mb-4 depth-layer-2">
-                    <div class="relative inline-flex items-center justify-center">
-                        <!-- Wreath SVG -->
-                        <svg class="w-48 sm:w-56 h-auto" viewBox="0 0 240 84" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M22 52C58 46 84 56 102 66" stroke="#7E22CE" stroke-width="1.4" stroke-linecap="round" opacity="0.35"/>
-                            <path d="M218 52C182 46 156 56 138 66" stroke="#7E22CE" stroke-width="1.4" stroke-linecap="round" opacity="0.35"/>
-                            <!-- Left & Right Lilac Leaves -->
-                            <ellipse cx="62" cy="48" rx="13" ry="5.5" transform="rotate(-18 62 48)" fill="#DDD6FE"/>
-                            <ellipse cx="178" cy="48" rx="13" ry="5.5" transform="rotate(18 178 48)" fill="#DDD6FE"/>
-                            <ellipse cx="82" cy="54" rx="11" ry="4.5" transform="rotate(-10 82 54)" fill="#E9D5FF"/>
-                            <ellipse cx="158" cy="54" rx="11" ry="4.5" transform="rotate(10 158 54)" fill="#E9D5FF"/>
-                            <!-- Side White & Lavender Blossoms -->
-                            <circle cx="88" cy="42" r="9" fill="#F3E8FF"/>
-                            <circle cx="88" cy="42" r="3.5" fill="#9333EA"/>
-                            <circle cx="152" cy="42" r="9" fill="#F3E8FF"/>
-                            <circle cx="152" cy="42" r="3.5" fill="#9333EA"/>
-                            <!-- Center Amethyst & Pearl Medallion -->
-                            <circle cx="120" cy="42" r="32" fill="#FAF5FF" stroke="#D8B4FE" stroke-width="2"/>
-                            <circle cx="120" cy="42" r="26" fill="url(#crestGrad)"/>
-                            <defs>
-                                <linearGradient id="crestGrad" x1="94" y1="16" x2="146" y2="68" gradientUnits="userSpaceOnUse">
-                                    <stop stop-color="#9333EA"/>
-                                    <stop offset="0.5" stop-color="#6B21A8"/>
-                                    <stop offset="1" stop-color="#3B0764"/>
-                                </linearGradient>
-                            </defs>
-                        </svg>
-                        <!-- Crisp White "21" Typography Centered inside Crest -->
-                        <span class="absolute font-serif text-2xl sm:text-3xl font-extrabold text-white tracking-tight select-none" style="top: 50%; transform: translateY(-52%);">21</span>
-                    </div>
+                <!-- Interactive Hint Pill -->
+                <div class="flex justify-center mb-3 parallax-layer-1">
+                    <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-lilac-50/90 border border-lilac-200/80 text-[11px] font-medium text-lilac-700">
+                        <i data-lucide="wand-2" class="w-3 h-3 text-lilac-600"></i>
+                        <span>Tip: Tap anywhere on the card to bloom flowers</span>
+                    </span>
                 </div>
 
                 <!-- Personalized Guest Banner (Shown when ?to=Name is in URL) -->
-                <div id="personalized-banner" class="hidden mb-5 depth-layer-1">
-                    <div class="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-gradient-to-r from-lilac-50 via-white to-wisteria-50 border border-lilac-200 shadow-sm">
-                        <i data-lucide="heart" class="w-3.5 h-3.5 text-lilac-600 fill-lilac-600"></i>
-                        <span class="font-botanical italic text-lg sm:text-xl text-plum">
-                            Dearest <strong id="guest-display-name" class="font-bold text-lilac-700">Friend</strong>, you are warmly invited!
+                <div id="personalized-banner" class="hidden mb-5 parallax-layer-2">
+                    <div class="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-gradient-to-r from-lilac-100 via-white to-lilac-100 border border-lilac-300 shadow-sm">
+                        <i data-lucide="sparkles" class="w-3.5 h-3.5 text-lilac-600"></i>
+                        <span class="font-botanical italic text-lg sm:text-xl text-obsidian">
+                            Dearest <strong id="guest-display-name" class="font-bold text-lilac-800">Friend</strong>, you are warmly invited!
                         </span>
                     </div>
                 </div>
 
+                <!-- 21st Milestone Medallion Crest -->
+                <div class="relative inline-flex items-center justify-center my-2 parallax-layer-2">
+                    <div class="w-24 h-24 sm:w-28 sm:h-28 rounded-full border border-dashed border-lilac-300 animate-spin-slow"></div>
+                    <div class="absolute w-20 h-20 sm:w-24 sm:h-24 rounded-full bg-gradient-to-br from-lilac-600 via-lilac-700 to-amethyst-800 text-white flex flex-col items-center justify-center shadow-lg shadow-lilac-700/25 border-2 border-white">
+                        <span class="text-[9px] uppercase tracking-[0.22em] text-lilac-200 font-semibold">Turning</span>
+                        <span class="font-serif text-3xl sm:text-4xl font-bold leading-none my-0.5">21</span>
+                        <span class="text-[8px] uppercase tracking-[0.18em] text-lilac-200">Years</span>
+                    </div>
+                </div>
+
                 <!-- Event Subtitle -->
-                <p class="text-xs sm:text-sm uppercase tracking-[0.28em] text-lilac-800 font-semibold depth-layer-1">
-                    Celebrating Twenty-One Years In Bloom
+                <p class="text-xs sm:text-sm uppercase tracking-[0.28em] text-lilac-800 font-semibold mt-4 parallax-layer-1">
+                    Join Us To Celebrate
                 </p>
 
                 <!-- Main Title: Lisathma's 21st Birthday -->
-                <h1 class="font-serif text-5xl sm:text-7xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-plum via-lilac-700 to-wisteria-600 mt-2 pb-1 tracking-tight depth-layer-2">
+                <h1 class="font-serif text-5xl sm:text-7xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-lilac-900 via-lilac-700 to-amethyst-600 mt-2 pb-1 tracking-tight parallax-layer-2">
                     Lisathma
                 </h1>
-                <p class="font-botanical italic text-2xl sm:text-3xl text-lilac-800 font-bold -mt-1 depth-layer-1">
-                    21st Birthday Garden Party
+                <p class="font-botanical italic text-2xl sm:text-3xl text-lilac-800 font-semibold -mt-1 parallax-layer-1">
+                    21st Birthday Celebration
                 </p>
 
                 <p class="text-sm sm:text-base text-slate-600 max-w-lg mx-auto mt-4 leading-relaxed">
-                    Join us under a canopy of white and lavender blossoms to celebrate Lisathma turning <strong class="text-lilac-800">21</strong>—an afternoon of noon lunch, joy, and unforgettable memories at our home.
+                    Twenty-one years of grace, laughter, and unforgettable memories. Come celebrate Lisathma’s milestone birthday lunch with us at our home!
                 </p>
 
-                <!-- Interactive Floral Shower & Tap-to-Bloom Hint -->
-                <div class="mt-6 flex flex-col items-center gap-2 depth-layer-1">
+                <!-- Action Pill: Shower With Purple & White Blossoms -->
+                <div class="mt-6 flex flex-wrap items-center justify-center gap-3 parallax-layer-1">
                     <button id="bloom-flowers-btn" type="button"
-                        class="group inline-flex items-center gap-2.5 px-6 py-3 rounded-full bg-gradient-to-r from-lilac-600 via-lilac-700 to-wisteria-800 hover:from-lilac-500 hover:to-lilac-700 text-white font-semibold text-xs sm:text-sm shadow-md shadow-lilac-700/20 transition-all duration-300 active:scale-95 cursor-pointer">
+                        class="group inline-flex items-center gap-2 px-6 py-3 rounded-full bg-gradient-to-r from-lilac-700 to-amethyst-700 hover:from-lilac-600 hover:to-amethyst-600 text-white font-semibold text-xs sm:text-sm shadow-md shadow-lilac-700/20 transition-all duration-300 active:scale-95 cursor-pointer">
                         <i data-lucide="flower-2" class="w-4 h-4 text-lilac-200 group-hover:rotate-45 transition-transform duration-300"></i>
                         <span>Shower With Flowers</span>
                     </button>
-                    <span class="text-[11px] text-lilac-700/80 font-medium">
-                        Tip: Tap anywhere on the card to bloom watercolor flowers!
-                    </span>
                 </div>
 
                 <!-- Botanical Divider -->
                 <div class="my-8 flex items-center justify-center gap-3">
                     <span class="h-px w-16 sm:w-24 bg-gradient-to-r from-transparent to-lilac-300"></span>
-                    <i data-lucide="sparkles" class="w-4 h-4 text-lilac-500"></i>
+                    <i data-lucide="crown" class="w-4 h-4 text-lilac-600"></i>
                     <span class="h-px w-16 sm:w-24 bg-gradient-to-l from-transparent to-lilac-300"></span>
                 </div>
 
-                <!-- Event Date, Time & Venue Petal Cards -->
-                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 text-center depth-layer-1">
+                <!-- Event Date, Time & Venue Cards -->
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 text-center parallax-layer-1">
                     <!-- Date -->
                     <div class="rounded-2xl bg-lilac-50/80 border border-lilac-200/80 p-5 flex flex-col items-center hover:bg-lilac-50 transition-colors">
                         <div class="w-11 h-11 rounded-full bg-white border border-lilac-200 flex items-center justify-center text-lilac-700 shadow-sm mb-3">
                             <i data-lucide="calendar-heart" class="w-5 h-5"></i>
                         </div>
                         <span class="text-[11px] font-bold uppercase tracking-widest text-lilac-800">Date</span>
-                        <p class="font-serif text-lg font-bold text-plum mt-1">Saturday, Dec 12</p>
+                        <p class="font-serif text-lg font-bold text-obsidian mt-1">Saturday, Dec 12</p>
                         <p class="text-xs text-slate-500 mt-0.5">2026</p>
                     </div>
 
@@ -412,29 +364,95 @@
                             <i data-lucide="sun" class="w-5 h-5"></i>
                         </div>
                         <span class="text-[11px] font-bold uppercase tracking-widest text-lilac-800">Time</span>
-                        <p class="font-serif text-lg font-bold text-plum mt-1">12:00 PM (Noon)</p>
-                        <p class="text-xs text-slate-500 mt-0.5">Garden Lunch & Toast</p>
+                        <p class="font-serif text-lg font-bold text-obsidian mt-1">12:00 PM (Noon)</p>
+                        <p class="text-xs text-slate-500 mt-0.5">Birthday Lunch & Party</p>
                     </div>
 
                     <!-- Venue -->
-                    <div class="rounded-2xl bg-wisteria-50/80 border border-wisteria-200/80 p-5 flex flex-col items-center hover:bg-wisteria-50 transition-colors">
-                        <div class="w-11 h-11 rounded-full bg-white border border-wisteria-200 flex items-center justify-center text-wisteria-800 shadow-sm mb-3">
+                    <div class="rounded-2xl bg-lilac-50/80 border border-lilac-200/80 p-5 flex flex-col items-center hover:bg-lilac-50 transition-colors">
+                        <div class="w-11 h-11 rounded-full bg-white border border-lilac-200 flex items-center justify-center text-lilac-700 shadow-sm mb-3">
                             <i data-lucide="home" class="w-5 h-5"></i>
                         </div>
-                        <span class="text-[11px] font-bold uppercase tracking-widest text-wisteria-800">Venue</span>
-                        <p class="font-serif text-lg font-bold text-plum mt-1">Our Home</p>
+                        <span class="text-[11px] font-bold uppercase tracking-widest text-lilac-800">Venue</span>
+                        <p class="font-serif text-lg font-bold text-obsidian mt-1">Our Home</p>
                         <p class="text-xs text-slate-500 mt-0.5">Warm Family Welcome</p>
                     </div>
                 </div>
 
-                <!-- Live Floral Countdown Timer -->
-                <div class="mt-8 rounded-3xl bg-gradient-to-r from-lilac-50/80 via-white to-wisteria-50/80 border border-lilac-200/80 p-6">
+                <!-- Interactive Metallic Silver-Lavender Scratch-Off Reveal -->
+                <div class="mt-9 text-center">
+                    <div class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-[0.2em] text-lilac-800 mb-3">
+                        <i data-lucide="sparkles" class="w-3.5 h-3.5 text-lilac-600"></i>
+                        <span>Scratch Foil to Reveal 21st Special Moment</span>
+                    </div>
+                    <div id="scratch-container" class="relative max-w-md mx-auto h-28 rounded-2xl bg-gradient-to-r from-lilac-100 via-white to-lilac-100 border border-lilac-300 shadow-inner overflow-hidden select-none">
+                        <!-- Hidden Message Underneath -->
+                        <div class="absolute inset-0 flex flex-col items-center justify-center px-4 text-center">
+                            <span class="text-[10px] font-bold uppercase tracking-widest text-lilac-700">21st Milestone Highlight</span>
+                            <p class="font-serif text-base sm:text-lg font-bold text-obsidian mt-0.5">
+                                Birthday Cake Cutting & Toast at 12:30 PM
+                            </p>
+                            <p class="text-xs text-slate-600 mt-0.5">Followed by celebratory lunch & music at our home</p>
+                        </div>
+                        <!-- Interactive Scratch Foil Canvas -->
+                        <canvas id="scratch-canvas" class="absolute inset-0 w-full h-full cursor-crosshair touch-none"></canvas>
+                    </div>
+                </div>
+
+                <!-- Swipeable "21 Chapters in Bloom" Milestone Strip -->
+                <div class="mt-9 text-left">
+                    <div class="flex items-center justify-between mb-3 px-1">
+                        <span class="text-[11px] font-bold uppercase tracking-[0.2em] text-lilac-800 flex items-center gap-1.5">
+                            <i data-lucide="book-open" class="w-3.5 h-3.5 text-lilac-600"></i>
+                            <span>21 Chapters in Bloom</span>
+                        </span>
+                        <span class="text-[11px] text-slate-400">Swipe →</span>
+                    </div>
+                    <div class="flex gap-3.5 overflow-x-auto pb-2 snap-x snap-mandatory no-scrollbar">
+                        <!-- Chapter 1 -->
+                        <div class="snap-center shrink-0 w-56 rounded-2xl bg-gradient-to-b from-white to-lilac-50/90 border border-lilac-200 p-4 shadow-sm">
+                            <div class="flex items-center justify-between text-xs font-bold text-lilac-700 mb-2">
+                                <span>Chapter 01</span>
+                                <span class="px-2 py-0.5 rounded-full bg-lilac-100 text-[10px]">2005</span>
+                            </div>
+                            <h4 class="font-serif text-base font-bold text-obsidian">The First Blossom</h4>
+                            <p class="text-xs text-slate-600 mt-1 leading-relaxed">
+                                December 12, 2005 — the day Lisathma arrived and filled our home with endless joy.
+                            </p>
+                        </div>
+                        <!-- Chapter 2 -->
+                        <div class="snap-center shrink-0 w-56 rounded-2xl bg-gradient-to-b from-white to-lilac-50/90 border border-lilac-200 p-4 shadow-sm">
+                            <div class="flex items-center justify-between text-xs font-bold text-lilac-700 mb-2">
+                                <span>Chapter 16</span>
+                                <span class="px-2 py-0.5 rounded-full bg-lilac-100 text-[10px]">2021</span>
+                            </div>
+                            <h4 class="font-serif text-base font-bold text-obsidian">Sweet Sixteen</h4>
+                            <p class="text-xs text-slate-600 mt-1 leading-relaxed">
+                                Stepping into young adulthood with kindness, big dreams, and radiant energy.
+                            </p>
+                        </div>
+                        <!-- Chapter 3 -->
+                        <div class="snap-center shrink-0 w-56 rounded-2xl bg-gradient-to-br from-lilac-700 to-amethyst-800 text-white border border-lilac-600 p-4 shadow-md">
+                            <div class="flex items-center justify-between text-xs font-bold text-lilac-200 mb-2">
+                                <span>Chapter 21</span>
+                                <span class="px-2 py-0.5 rounded-full bg-white/15 text-white text-[10px]">Dec 12, 2026</span>
+                            </div>
+                            <h4 class="font-serif text-base font-bold text-white">Twenty-One Today</h4>
+                            <p class="text-xs text-lilac-100 mt-1 leading-relaxed">
+                                Celebrating her 21st milestone surrounded by her favorite people at noon!
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Live Countdown Timer -->
+                <div class="mt-9 rounded-3xl bg-gradient-to-r from-lilac-50 via-white to-lilac-50 border border-lilac-200/80 p-6">
                     <p class="text-[11px] font-bold uppercase tracking-[0.22em] text-lilac-800 mb-4">
-                        Countdown to 21
+                        Counting Down To 21
                     </p>
                     <div class="grid grid-cols-4 gap-2 sm:gap-4 max-w-md mx-auto">
                         <div class="rounded-2xl bg-white border border-lilac-200 p-3 shadow-sm">
-                            <div id="cd-days" class="font-serif text-2xl sm:text-4xl font-bold text-plum tabular-nums">00</div>
+                            <div id="cd-days" class="font-serif text-2xl sm:text-4xl font-bold text-lilac-800 tabular-nums">00</div>
                             <div class="text-[10px] sm:text-xs font-semibold uppercase tracking-wider text-slate-500 mt-1">Days</div>
                         </div>
                         <div class="rounded-2xl bg-white border border-lilac-200 p-3 shadow-sm">
@@ -442,7 +460,7 @@
                             <div class="text-[10px] sm:text-xs font-semibold uppercase tracking-wider text-slate-500 mt-1">Hours</div>
                         </div>
                         <div class="rounded-2xl bg-white border border-lilac-200 p-3 shadow-sm">
-                            <div id="cd-mins" class="font-serif text-2xl sm:text-4xl font-bold text-wisteria-800 tabular-nums">00</div>
+                            <div id="cd-mins" class="font-serif text-2xl sm:text-4xl font-bold text-amethyst-700 tabular-nums">00</div>
                             <div class="text-[10px] sm:text-xs font-semibold uppercase tracking-wider text-slate-500 mt-1">Mins</div>
                         </div>
                         <div class="rounded-2xl bg-white border border-lilac-200 p-3 shadow-sm">
@@ -452,146 +470,51 @@
                     </div>
                 </div>
 
-                <!-- Interactive Botanical Foil Scratch-Off ("Secret 21st Reveal") -->
-                <div class="mt-8 rounded-3xl bg-white border border-lilac-200 p-5 sm:p-6 shadow-sm">
-                    <div class="flex items-center justify-center gap-2 text-xs font-bold uppercase tracking-widest text-lilac-800 mb-2">
-                        <i data-lucide="sparkles" class="w-4 h-4 text-lilac-600"></i>
-                        <span>Secret 21st Surprise</span>
-                    </div>
-                    <p class="text-xs text-slate-500 mb-3">Rub your finger or mouse over the silver-lavender foil to reveal a special party highlight!</p>
-                    
-                    <div id="scratch-wrapper" class="relative max-w-md mx-auto h-28 rounded-2xl overflow-hidden border border-lilac-300 bg-gradient-to-r from-lilac-100 via-white to-wisteria-100 flex flex-col items-center justify-center px-4 select-none">
-                        <!-- Hidden Prize / Highlight Underneath -->
-                        <div class="text-center">
-                            <span class="inline-block px-2.5 py-0.5 rounded-full bg-lilac-700 text-white text-[10px] font-bold uppercase tracking-wider mb-1">
-                                VIP Garden Highlight
-                            </span>
-                            <p class="font-serif text-base sm:text-lg font-bold text-plum">
-                                21st Champagne Toast & Cake Cutting at 12:30 PM!
-                            </p>
-                            <p class="text-[11px] text-lilac-800 font-medium mt-0.5">
-                                Plus a Polaroid Keepsake Photo Booth in the Garden
-                            </p>
-                        </div>
-                        <!-- Metallic Foil Canvas Overlay -->
-                        <canvas id="scratch-canvas" class="absolute inset-0 w-full h-full transition-opacity duration-700"></canvas>
-                    </div>
-                </div>
-
-                <!-- Swipeable "21 Chapters" Milestone Polaroid Strip -->
-                <div class="mt-9 text-left">
-                    <div class="flex items-center justify-between px-1 mb-3">
-                        <div>
-                            <h2 class="font-serif text-xl sm:text-2xl font-bold text-plum">21 Chapters in Bloom</h2>
-                            <p class="text-xs text-slate-500">Swipe through Lisathma's milestone journey</p>
-                        </div>
-                        <span class="inline-flex items-center gap-1 text-[11px] font-semibold text-lilac-700 bg-lilac-50 border border-lilac-200 px-3 py-1 rounded-full">
-                            <span>Swipe</span>
-                            <i data-lucide="arrow-right" class="w-3 h-3"></i>
-                        </span>
-                    </div>
-
-                    <div class="flex gap-4 overflow-x-auto snap-x snap-mandatory pb-3 pt-1 px-1 no-scrollbar">
-                        <!-- Polaroid 1 -->
-                        <div class="snap-center shrink-0 w-56 sm:w-60 rounded-2xl bg-white border border-lilac-200 p-3.5 shadow-sm hover:-translate-y-1 transition-transform">
-                            <div class="h-36 rounded-xl bg-gradient-to-br from-lilac-100 via-white to-wisteria-100 border border-lilac-100 flex flex-col items-center justify-center relative overflow-hidden">
-                                <svg class="w-16 h-16" viewBox="0 0 64 64" fill="none">
-                                    <circle cx="32" cy="32" r="22" fill="#E9D5FF"/>
-                                    <circle cx="32" cy="32" r="12" fill="#FFFFFF"/>
-                                    <circle cx="32" cy="32" r="5" fill="#9333EA"/>
-                                </svg>
-                                <span class="absolute top-2 right-2 px-2 py-0.5 rounded-full bg-white/90 text-[10px] font-bold text-lilac-800 border border-lilac-200">2005</span>
-                            </div>
-                            <p class="font-botanical italic text-lg font-bold text-plum mt-3">Chapter I • The Beginning</p>
-                            <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Born on December 12—bringing bright smiles and warmth from day one.</p>
-                        </div>
-
-                        <!-- Polaroid 2 -->
-                        <div class="snap-center shrink-0 w-56 sm:w-60 rounded-2xl bg-white border border-lilac-200 p-3.5 shadow-sm hover:-translate-y-1 transition-transform">
-                            <div class="h-36 rounded-xl bg-gradient-to-br from-wisteria-100 via-white to-lilac-100 border border-lilac-100 flex flex-col items-center justify-center relative overflow-hidden">
-                                <svg class="w-16 h-16" viewBox="0 0 64 64" fill="none">
-                                    <path d="M32 12L37 25L51 25L40 34L44 48L32 39L20 48L24 34L13 25L27 25L32 12Z" fill="#C084FC"/>
-                                    <circle cx="32" cy="31" r="6" fill="#FFFFFF"/>
-                                </svg>
-                                <span class="absolute top-2 right-2 px-2 py-0.5 rounded-full bg-white/90 text-[10px] font-bold text-lilac-800 border border-lilac-200">Sweet 16</span>
-                            </div>
-                            <p class="font-botanical italic text-lg font-bold text-plum mt-3">Chapter II • Blossoming</p>
-                            <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">School adventures, lifelong friendships, and fearless curiosity.</p>
-                        </div>
-
-                        <!-- Polaroid 3 -->
-                        <div class="snap-center shrink-0 w-56 sm:w-60 rounded-2xl bg-white border border-lilac-200 p-3.5 shadow-sm hover:-translate-y-1 transition-transform">
-                            <div class="h-36 rounded-xl bg-gradient-to-br from-lilac-50 via-wisteria-100 to-white border border-lilac-100 flex flex-col items-center justify-center relative overflow-hidden">
-                                <svg class="w-16 h-16" viewBox="0 0 64 64" fill="none">
-                                    <circle cx="24" cy="28" r="12" fill="#DDD6FE"/>
-                                    <circle cx="40" cy="28" r="12" fill="#C084FC" opacity="0.7"/>
-                                    <circle cx="32" cy="40" r="12" fill="#9333EA" opacity="0.55"/>
-                                    <circle cx="32" cy="32" r="5" fill="#FFFFFF"/>
-                                </svg>
-                                <span class="absolute top-2 right-2 px-2 py-0.5 rounded-full bg-white/90 text-[10px] font-bold text-lilac-800 border border-lilac-200">Dreams</span>
-                            </div>
-                            <p class="font-botanical italic text-lg font-bold text-plum mt-3">Chapter III • Chasing Horizons</p>
-                            <p class="text-xs text-slate-500 mt-0.5 leading-relaxed">Stepping boldly into new passions, creativity, and big dreams.</p>
-                        </div>
-
-                        <!-- Polaroid 4 -->
-                        <div class="snap-center shrink-0 w-56 sm:w-60 rounded-2xl bg-gradient-to-b from-lilac-50 to-white border-2 border-lilac-300 p-3.5 shadow-md hover:-translate-y-1 transition-transform">
-                            <div class="h-36 rounded-xl bg-gradient-to-br from-lilac-700 via-plum to-wisteria-800 flex flex-col items-center justify-center relative overflow-hidden text-white">
-                                <span class="font-serif text-4xl font-extrabold tracking-tight">21</span>
-                                <span class="text-[10px] uppercase tracking-[0.25em] text-lilac-200 mt-1">Dec 12, 2026</span>
-                                <span class="absolute top-2 right-2 px-2 py-0.5 rounded-full bg-white/20 text-[10px] font-bold text-white backdrop-blur-sm">Today</span>
-                            </div>
-                            <p class="font-botanical italic text-lg font-bold text-lilac-800 mt-3">Chapter IV • Twenty-One!</p>
-                            <p class="text-xs text-slate-600 mt-0.5 leading-relaxed">Celebrating this golden milestone surrounded by our favorite people.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Action Buttons: VIP Pass Download, Map Directions & Phone Calendar -->
-                <div class="mt-8 flex flex-col sm:flex-row flex-wrap items-center justify-center gap-3 depth-layer-1">
-                    <button id="download-vip-pass-btn" type="button"
-                        class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-gradient-to-r from-plum via-lilac-800 to-lilac-700 hover:from-lilac-800 hover:to-lilac-600 text-white font-semibold text-xs sm:text-sm shadow-lg shadow-plum/20 transition-all duration-300 active:scale-95 cursor-pointer">
-                        <i data-lucide="ticket" class="w-4 h-4 text-lilac-200"></i>
-                        <span>Download My 21st VIP Pass</span>
-                    </button>
-
+                <!-- Primary Action Buttons: Map, Calendar & Download Keepsake VIP Pass -->
+                <div class="mt-8 flex flex-col sm:flex-row flex-wrap items-center justify-center gap-3">
                     <button id="maps-btn" type="button"
-                        class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-white hover:bg-lilac-50 text-plum border border-lilac-300 font-semibold text-xs sm:text-sm shadow-sm transition-all duration-300 active:scale-95 cursor-pointer">
-                        <i data-lucide="map-pin" class="w-4 h-4 text-lilac-700"></i>
-                        <span>Location Map</span>
+                        class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-full bg-lilac-800 hover:bg-lilac-700 text-white font-semibold text-xs sm:text-sm shadow-md shadow-lilac-800/20 transition-all duration-300 active:scale-95 cursor-pointer">
+                        <i data-lucide="map-pin" class="w-4 h-4"></i>
+                        <span>View Location on Map</span>
                     </button>
 
                     <button id="download-ics-btn" type="button"
-                        class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-lilac-50 hover:bg-lilac-100 text-lilac-900 border border-lilac-200 font-semibold text-xs sm:text-sm shadow-sm transition-all duration-300 active:scale-95 cursor-pointer">
-                        <i data-lucide="calendar-plus" class="w-4 h-4 text-lilac-700"></i>
-                        <span>Save to Calendar</span>
+                        class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-full bg-white hover:bg-lilac-50 text-lilac-800 border border-lilac-200 font-semibold text-xs sm:text-sm shadow-sm transition-all duration-300 active:scale-95 cursor-pointer">
+                        <i data-lucide="calendar-plus" class="w-4 h-4"></i>
+                        <span>Add to Calendar</span>
+                    </button>
+
+                    <button id="download-vip-btn" type="button"
+                        class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-full bg-gradient-to-r from-lilac-100 to-white hover:from-lilac-200 hover:to-lilac-50 text-lilac-900 border border-lilac-300 font-semibold text-xs sm:text-sm shadow-sm transition-all duration-300 active:scale-95 cursor-pointer">
+                        <i data-lucide="ticket" class="w-4 h-4 text-lilac-700"></i>
+                        <span>Download 21st VIP Pass</span>
                     </button>
                 </div>
 
-                <!-- Bottom Floral Blessing -->
-                <div class="mt-8 pt-4 border-t border-lilac-100 flex flex-col items-center">
-                    <p class="font-botanical italic text-lg sm:text-xl text-lilac-900/80">
-                        "Your presence is the loveliest flower in Lisathma's 21st garden."
+                <!-- Bottom Quote -->
+                <div class="mt-8 pt-4 flex flex-col items-center">
+                    <p class="font-botanical italic text-lg text-slate-600">
+                        "Your presence at our home makes Lisathma's 21st celebration complete."
                     </p>
                 </div>
             </article>
         </div>
     </main>
 
-    <!-- Minimal Purple & White Footer -->
-    <footer class="relative z-10 border-t border-lilac-200/80 bg-white/80 backdrop-blur-md py-5 px-4 mt-8">
-        <div class="max-w-3xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-600">
+    <!-- Minimal Footer -->
+    <footer class="relative z-10 border-t border-lilac-200/70 bg-white/80 backdrop-blur-md py-5 px-4 mt-8">
+        <div class="max-w-3xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500">
             <div class="flex items-center gap-2">
-                <i data-lucide="flower-2" class="w-4 h-4 text-lilac-600"></i>
-                <span>Lisathma's 21st Birthday • Dec 12, 2026 at Noon</span>
+                <i data-lucide="crown" class="w-4 h-4 text-lilac-600"></i>
+                <span>Lisathma's 21st Birthday • Dec 12, 2026 at Noon • Our Home</span>
             </div>
             <div class="flex items-center gap-4">
-                <button id="copy-invite-btn" type="button" class="inline-flex items-center gap-1.5 text-lilac-800 hover:text-lilac-600 font-semibold transition-colors cursor-pointer">
+                <button id="copy-invite-btn" type="button" class="inline-flex items-center gap-1.5 text-slate-600 hover:text-lilac-800 font-medium transition-colors cursor-pointer">
                     <i data-lucide="link" class="w-3.5 h-3.5"></i>
                     <span>Share Link</span>
                 </button>
-                <span class="text-lilac-200">|</span>
-                <button id="open-host-modal-btn" type="button" class="inline-flex items-center gap-1.5 text-slate-600 hover:text-plum font-semibold transition-colors cursor-pointer">
+                <span class="text-slate-300">|</span>
+                <button id="open-host-modal-btn" type="button" class="inline-flex items-center gap-1.5 text-slate-600 hover:text-lilac-800 font-medium transition-colors cursor-pointer">
                     <i data-lucide="eye" class="w-3.5 h-3.5"></i>
                     <span>Host Access</span>
                 </button>
@@ -600,24 +523,24 @@
     </footer>
 
     <!-- PIN Modal for Host Access Tracker -->
-    <div id="pin-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-plum/30 backdrop-blur-sm p-4">
+    <div id="pin-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-obsidian/45 backdrop-blur-sm p-4">
         <div class="w-full max-w-sm rounded-3xl bg-white border border-lilac-200 p-6 sm:p-8 shadow-2xl relative">
-            <button id="close-pin-modal" type="button" class="absolute top-4 right-4 p-2 rounded-full text-slate-400 hover:text-plum hover:bg-lilac-50 transition-colors cursor-pointer">
+            <button id="close-pin-modal" type="button" class="absolute top-4 right-4 p-2 rounded-full text-slate-400 hover:text-slate-700 hover:bg-lilac-50 transition-colors cursor-pointer">
                 <i data-lucide="x" class="w-5 h-5"></i>
             </button>
             <div class="w-12 h-12 rounded-2xl bg-lilac-50 border border-lilac-200 flex items-center justify-center text-lilac-700 mb-4">
                 <i data-lucide="shield-check" class="w-6 h-6"></i>
             </div>
-            <h3 class="font-serif text-2xl font-bold text-plum">Host Access Tracker</h3>
+            <h3 class="font-serif text-2xl font-bold text-obsidian">Host Access Tracker</h3>
             <p class="text-xs text-slate-500 mt-1 leading-relaxed">
-                Enter your 4-digit host PIN to create personalized friend links and see who accessed Lisathma's 21st invite.
+                Enter your 4-digit host PIN to create custom friend invite links and check who opened Lisathma's 21st card.
                 <span class="text-lilac-700 font-semibold block mt-1">Default PIN: 1212</span>
             </p>
             
             <form id="pin-form" class="mt-5 space-y-4">
                 <input type="password" id="host-pin-input" maxlength="4" inputmode="numeric" placeholder="••••" required
-                    class="w-full text-center tracking-[0.75em] text-2xl font-bold rounded-2xl bg-alabaster border border-lilac-200 py-3 text-plum focus:outline-none focus:border-lilac-600">
-                <button type="submit" class="w-full rounded-2xl bg-lilac-700 hover:bg-lilac-600 text-white font-semibold text-sm py-3.5 shadow-md transition-colors cursor-pointer">
+                    class="w-full text-center tracking-[0.75em] text-2xl font-bold rounded-2xl bg-alabaster border border-lilac-200 py-3 text-obsidian focus:outline-none focus:border-lilac-600">
+                <button type="submit" class="w-full rounded-2xl bg-lilac-800 hover:bg-lilac-700 text-white font-semibold text-sm py-3.5 shadow-md transition-colors cursor-pointer">
                     Unlock Visitor Tracker
                 </button>
             </form>
@@ -633,9 +556,9 @@
                 <div>
                     <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-lilac-700 mb-1">
                         <span class="w-2 h-2 rounded-full bg-lilac-600 animate-pulse"></span>
-                        <span>21st Birthday Link Analytics</span>
+                        <span>Live Link Visitor Analytics</span>
                     </div>
-                    <h2 class="font-serif text-2xl sm:text-3xl font-bold text-plum">Who Accessed Lisathma's 21st Invite</h2>
+                    <h2 class="font-serif text-2xl sm:text-3xl font-bold text-obsidian">Who Accessed Lisathma's 21st Invite</h2>
                 </div>
                 <div class="flex flex-wrap items-center gap-2.5">
                     <button id="export-csv-btn" type="button" class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-white hover:bg-lilac-50 text-xs font-semibold text-lilac-800 border border-lilac-200 shadow-sm transition-colors cursor-pointer">
@@ -646,7 +569,7 @@
                         <i data-lucide="file-json" class="w-4 h-4 text-lilac-600"></i>
                         <span>Export JSON</span>
                     </button>
-                    <button id="close-host-dashboard" type="button" class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-plum hover:bg-lilac-800 text-xs font-semibold text-white transition-colors cursor-pointer">
+                    <button id="close-host-dashboard" type="button" class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-obsidian hover:bg-slate-800 text-xs font-semibold text-white transition-colors cursor-pointer">
                         <i data-lucide="arrow-left" class="w-4 h-4"></i>
                         <span>Back to Card</span>
                     </button>
@@ -654,35 +577,37 @@
             </div>
 
             <!-- Custom Friend Link & WhatsApp Generator -->
-            <div class="rounded-3xl bg-gradient-to-r from-lilac-50 via-white to-wisteria-50 border border-lilac-200 p-6 shadow-sm">
+            <div class="rounded-3xl bg-gradient-to-r from-lilac-50 via-white to-lilac-100/70 border border-lilac-200 p-6 shadow-sm">
                 <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
                     <div class="max-w-md">
-                        <h3 class="font-serif text-lg font-bold text-plum flex items-center gap-2">
-                            <i data-lucide="sparkles" class="w-4 h-4 text-lilac-600"></i>
+                        <h3 class="font-serif text-lg font-bold text-obsidian flex items-center gap-2">
+                            <i data-lucide="sparkles" class="w-4 h-4 text-lilac-700"></i>
                             <span>Create Trackable Friend Link</span>
                         </h3>
                         <p class="text-xs text-slate-600 mt-1 leading-relaxed">
-                            Enter a friend's name to create a personalized link (<code class="bg-white px-1.5 py-0.5 rounded border border-lilac-200 text-lilac-700">?to=Amaya</code>). It personalizes their card + 21st VIP Pass and logs their exact name when opened!
+                            Type a friend's name to generate a custom link on <code class="bg-white px-1.5 py-0.5 rounded border border-lilac-200 text-lilac-800">vkindustrialtechnologies.web.lk</code> (e.g., <code class="bg-white px-1.5 py-0.5 rounded border border-lilac-200 text-lilac-800">?to=Amaya</code>). It personalizes their invitation, VIP Pass, and logs their exact name below!
                         </p>
                     </div>
-                    <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 flex-1 max-w-xl">
-                        <input type="text" id="friend-name-input" placeholder="Friend's name (e.g. Amaya)"
-                            class="flex-1 rounded-xl bg-white border border-lilac-200 px-4 py-3 text-sm text-plum placeholder-slate-400 focus:outline-none focus:border-lilac-600">
+                    <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 flex-1 max-w-lg">
+                        <input type="text" id="friend-name-input" placeholder="Enter friend's name (e.g. Amaya)"
+                            class="flex-1 rounded-xl bg-white border border-lilac-200 px-4 py-3 text-sm text-obsidian placeholder-slate-400 focus:outline-none focus:border-lilac-600">
                         <button id="generate-friend-link-btn" type="button"
-                            class="inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-lilac-700 hover:bg-lilac-600 text-white font-semibold text-xs sm:text-sm shadow-sm transition-colors whitespace-nowrap cursor-pointer">
+                            class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-lilac-800 hover:bg-lilac-700 text-white font-semibold text-xs sm:text-sm shadow-sm transition-colors whitespace-nowrap cursor-pointer">
                             <i data-lucide="copy" class="w-4 h-4"></i>
                             <span>Copy Link</span>
                         </button>
-                        <button id="whatsapp-friend-btn" type="button"
-                            class="inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-white hover:bg-lilac-50 text-lilac-800 border border-lilac-300 font-semibold text-xs sm:text-sm shadow-sm transition-colors whitespace-nowrap cursor-pointer">
-                            <i data-lucide="send" class="w-4 h-4 text-lilac-600"></i>
-                            <span>WhatsApp</span>
-                        </button>
                     </div>
                 </div>
-                <div id="generated-link-preview" class="hidden mt-3 pt-3 border-t border-lilac-200/70 flex items-center justify-between gap-2 text-xs">
+                <div id="generated-link-preview" class="hidden mt-3 pt-3 border-t border-lilac-200/70 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs">
                     <span class="text-slate-600 truncate font-mono" id="generated-url-text"></span>
-                    <span class="text-lilac-700 font-semibold shrink-0">Ready to share!</span>
+                    <div class="flex items-center gap-3 shrink-0">
+                        <span class="text-lilac-700 font-semibold">Copied!</span>
+                        <a id="whatsapp-share-link" href="#" target="_blank" rel="noopener noreferrer"
+                            class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white font-semibold transition-colors">
+                            <i data-lucide="send" class="w-3 h-3"></i>
+                            <span>Send via WhatsApp</span>
+                        </a>
+                    </div>
                 </div>
             </div>
 
@@ -690,17 +615,17 @@
             <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
                 <div class="rounded-2xl bg-white border border-lilac-200 p-5 shadow-sm">
                     <p class="text-xs font-bold uppercase tracking-wider text-slate-400">Total Card Opens</p>
-                    <p id="stat-total-visits" class="font-serif text-3xl font-bold text-plum mt-1">0</p>
-                    <p class="text-xs text-slate-500 mt-1">Every time the link was opened</p>
+                    <p id="stat-total-visits" class="font-serif text-3xl font-bold text-lilac-800 mt-1">0</p>
+                    <p class="text-xs text-slate-500 mt-1">Every time the link was loaded</p>
                 </div>
                 <div class="rounded-2xl bg-white border border-lilac-200 p-5 shadow-sm">
                     <p class="text-xs font-bold uppercase tracking-wider text-slate-400">Named Friends Opened</p>
-                    <p id="stat-named-visitors" class="font-serif text-3xl font-bold text-lilac-700 mt-1">0</p>
-                    <p class="text-xs text-slate-500 mt-1">Personalized friend links opened</p>
+                    <p id="stat-named-visitors" class="font-serif text-3xl font-bold text-amethyst-700 mt-1">0</p>
+                    <p class="text-xs text-slate-500 mt-1">Distinct personalized links opened</p>
                 </div>
                 <div class="rounded-2xl bg-white border border-lilac-200 p-5 shadow-sm">
                     <p class="text-xs font-bold uppercase tracking-wider text-slate-400">Unique Devices</p>
-                    <p id="stat-unique-devices" class="font-serif text-3xl font-bold text-wisteria-800 mt-1">0</p>
+                    <p id="stat-unique-devices" class="font-serif text-3xl font-bold text-lilac-700 mt-1">0</p>
                     <p class="text-xs text-slate-500 mt-1">Distinct visitor browser sessions</p>
                 </div>
             </div>
@@ -709,8 +634,8 @@
             <div class="rounded-3xl bg-white border border-lilac-200 shadow-sm overflow-hidden">
                 <div class="p-5 border-b border-lilac-100 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
                     <div>
-                        <h3 class="font-serif text-lg font-bold text-plum">Live Visitor Access Log</h3>
-                        <p class="text-xs text-slate-500">Automatically records everyone who accesses your invitation link</p>
+                        <h3 class="font-serif text-lg font-bold text-obsidian">Live Visitor Access Log</h3>
+                        <p class="text-xs text-slate-500">Automatically records everyone who accesses your hosted invitation link</p>
                     </div>
                     <span id="storage-mode-badge" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-lilac-50 border border-lilac-200 text-lilac-800 text-xs font-semibold">
                         <i data-lucide="cloud-check" class="w-3.5 h-3.5"></i>
@@ -727,7 +652,7 @@
                                 <th class="py-3.5 px-5">Accessed At</th>
                             </tr>
                         </thead>
-                        <tbody id="host-visits-tbody" class="divide-y divide-lilac-100 text-sm">
+                        <tbody id="host-visits-tbody" class="divide-y divide-lilac-100/80 text-sm">
                             <tr>
                                 <td colspan="4" class="py-8 text-center text-slate-400 text-xs">Loading access logs...</td>
                             </tr>
@@ -736,29 +661,38 @@
                 </div>
             </div>
 
-            <!-- GitHub Pages Hosting Guide -->
-            <div class="rounded-3xl bg-lilac-50/80 border border-lilac-200 p-6 space-y-2.5">
-                <div class="flex items-center gap-2 text-plum font-bold text-sm">
-                    <i data-lucide="github" class="w-5 h-5 text-lilac-700"></i>
-                    <span>Hosting on GitHub Pages (`username.github.io`)</span>
+            <!-- Live Deployment & Cloud Tracking Setup Guide -->
+            <div class="rounded-3xl bg-lilac-50/80 border border-lilac-200 p-6 space-y-3">
+                <div class="flex items-center gap-2 text-lilac-900 font-bold text-sm">
+                    <i data-lucide="globe" class="w-5 h-5 text-lilac-700"></i>
+                    <span>Hosted Live at vkindustrialtechnologies.web.lk</span>
                 </div>
                 <p class="text-xs text-slate-700 leading-relaxed">
-                    Upload this single <code class="bg-white px-1.5 py-0.5 rounded border border-lilac-200 font-mono">index.html</code> file to a public GitHub repository and enable <strong>Settings → Pages → Deploy from main branch</strong>. To sync visitor opens across all friends' phones when hosted statically on GitHub, paste your free Firebase Web App config into <code class="bg-white px-1 rounded">window.CUSTOM_FIREBASE_CONFIG</code> or a webhook URL into <code class="bg-white px-1 rounded">window.CUSTOM_TRACKING_WEBHOOK</code> inside the script.
+                    This single <code class="bg-white px-1.5 py-0.5 rounded border border-lilac-200 font-mono">lisathma_birthday_invitation.html</code> file is configured for your live URL <strong>https://vkindustrialtechnologies.web.lk/lisathma_birthday_invitation.html</strong>:
                 </p>
+                <ol class="list-decimal list-inside text-xs text-slate-700 space-y-1.5 leading-relaxed">
+                    <li>Upload this updated file to your GitHub repository as <code class="bg-white px-1 rounded">lisathma_birthday_invitation.html</code> so it serves live at <code class="bg-white px-1 rounded">https://vkindustrialtechnologies.web.lk/lisathma_birthday_invitation.html</code>.</li>
+                    <li>All custom friend links generated above automatically point to <code class="bg-white px-1 rounded">https://vkindustrialtechnologies.web.lk/lisathma_birthday_invitation.html?to=FriendName</code>.</li>
+                    <li><strong>Cross-Device Visitor Sync:</strong> Paste your free Firebase Web App config into <code class="bg-white px-1 rounded">window.CUSTOM_FIREBASE_CONFIG</code> (or a Google Apps Script webhook URL in <code class="bg-white px-1 rounded">window.CUSTOM_TRACKING_WEBHOOK</code>) to see friend opens across all phones in real time.</li>
+                </ol>
             </div>
 
         </div>
     </div>
 
-    <!-- Interactive Engines: Web Audio Chimes, 3D Parallax, Tap-to-Bloom Flowers, Foil Scratch-Off, VIP Pass Canvas & Tracking -->
+    <!-- Interactive Engines: 3D Parallax, Web Audio Chimes, Tap-to-Bloom Flowers, Scratch Foil, VIP Pass PNG & Visitor Tracker -->
     <script type="module">
         import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
         import { getAuth, signInAnonymously, signInWithCustomToken } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
         import { getFirestore, collection, addDoc, onSnapshot } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
 
-        // Optional: Paste Firebase config object here for cross-device visitor sync on GitHub Pages
-        window.CUSTOM_FIREBASE_CONFIG = null;
-        // Optional: Paste a Google Apps Script / Webhook URL to receive instant visit logs
+        // Live Hosted Invitation URL & Venue Map Link
+        const HOSTED_INVITE_URL = "https://vkindustrialtechnologies.web.lk/lisathma_birthday_invitation.html";
+        const VENUE_MAPS_URL = "https://maps.app.goo.gl/zxQU5Uei3vLCtLDT8";
+
+        // Optional: Paste your Firebase config object here for cross-device visitor sync
+        window.CUSTOM_FIREBASE_CONFIG = "https://lisathma-birthday-default-rtdb.asia-southeast1.firebasedatabase.app/";
+        // Optional: Or paste a Google Apps Script / Webhook URL to receive instant notifications when someone opens your link
         window.CUSTOM_TRACKING_WEBHOOK = "";
 
         lucide.createIcons();
@@ -770,17 +704,66 @@
         if (invitedGuestParam) {
             document.getElementById('envelope-guest-name').textContent = invitedGuestParam;
             document.getElementById('envelope-recipient-label').classList.remove('hidden');
+
             document.getElementById('guest-display-name').textContent = invitedGuestParam;
             document.getElementById('personalized-banner').classList.remove('hidden');
         }
+
+        // --- Synthesized Web Audio Music-Box Chimes (Zero External Files) ---
+        let audioEnabled = true;
+        let audioCtx = null;
+
+        function playChime(freq = 587.33, duration = 0.65, delay = 0) {
+            if (!audioEnabled) return;
+            try {
+                if (!audioCtx) {
+                    const AudioContext = window.AudioContext || window.webkitAudioContext;
+                    audioCtx = new AudioContext();
+                }
+                if (audioCtx.state === 'suspended') {
+                    audioCtx.resume();
+                }
+                const now = audioCtx.currentTime + delay;
+                const osc = audioCtx.createOscillator();
+                const gain = audioCtx.createGain();
+                osc.type = 'sine';
+                osc.frequency.setValueAtTime(freq, now);
+
+                gain.gain.setValueAtTime(0.0001, now);
+                gain.gain.exponentialRampToValueAtTime(0.08, now + 0.03);
+                gain.gain.exponentialRampToValueAtTime(0.0001, now + duration);
+
+                osc.connect(gain);
+                gain.connect(audioCtx.destination);
+                osc.start(now);
+                osc.stop(now + duration + 0.05);
+            } catch (e) {
+                // Ignore audio restriction errors
+            }
+        }
+
+        function playCelebrationArpeggio() {
+            const notes = [523.25, 659.25, 783.99, 1046.50, 1318.51]; // C5, E5, G5, C6, E6
+            notes.forEach((n, idx) => playChime(n, 0.85, idx * 0.09));
+            if (navigator.vibrate) navigator.vibrate([25, 40, 35]);
+        }
+
+        const audioToggleBtn = document.getElementById('audio-toggle-btn');
+        audioToggleBtn.addEventListener('click', () => {
+            audioEnabled = !audioEnabled;
+            document.getElementById('audio-icon').setAttribute('data-lucide', audioEnabled ? 'volume-2' : 'volume-x');
+            document.getElementById('audio-label').textContent = audioEnabled ? 'Chimes On' : 'Muted';
+            lucide.createIcons();
+            if (audioEnabled) playChime(783.99, 0.4);
+        });
 
         // --- Toast Notification Helper ---
         function showToast(message) {
             const container = document.getElementById('toast-container');
             const toast = document.createElement('div');
-            toast.className = 'pointer-events-auto flex items-center gap-2.5 px-4 py-3 rounded-2xl bg-white/95 border border-lilac-200 text-plum shadow-xl backdrop-blur-md text-xs sm:text-sm font-medium transition-all duration-300';
+            toast.className = 'pointer-events-auto flex items-center gap-2.5 px-4 py-3 rounded-2xl bg-white/95 border border-lilac-200 text-obsidian shadow-xl backdrop-blur-md text-xs sm:text-sm font-medium transition-all duration-300';
             toast.innerHTML = `
-                <i data-lucide="flower-2" class="w-4 h-4 text-lilac-600 shrink-0"></i>
+                <i data-lucide="sparkles" class="w-4 h-4 text-lilac-700 shrink-0"></i>
                 <span>${message}</span>
             `;
             container.appendChild(toast);
@@ -793,154 +776,61 @@
             }, 3400);
         }
 
-        // --- 1. Web Audio API Botanical Harp Chimes & Haptics (Zero External Audio Files) ---
-        let soundEnabled = true;
-        let audioCtx = null;
+        // --- 3D Gyroscope & Cursor Parallax Tilt ---
+        const tiltCard = document.getElementById('tilt-card');
+        const floralBg = document.getElementById('floral-parallax-bg');
 
-        function playBotanicalChime(type = 'bloom') {
-            if (navigator.vibrate) {
-                navigator.vibrate(type === 'seal' ? [25, 40, 35] : 15);
-            }
-            if (!soundEnabled) return;
-
-            try {
-                if (!audioCtx) {
-                    const AudioContextClass = window.AudioContext || window.webkitAudioContext;
-                    audioCtx = new AudioContextClass();
-                }
-                if (audioCtx.state === 'suspended') {
-                    audioCtx.resume();
-                }
-
-                // Pentatonic celestial harp frequencies (C5, E5, G5, B5, D6, E6)
-                const chords = {
-                    seal: [523.25, 659.25, 783.99, 987.77, 1174.66],
-                    reveal: [587.33, 739.99, 880.00, 1174.66],
-                    bloom: [659.25, 783.99, 987.77, 1318.51]
-                };
-                const notes = type === 'bloom'
-                    ? [chords.bloom[Math.floor(Math.random() * chords.bloom.length)]]
-                    : chords[type] || chords.bloom;
-
-                notes.forEach((freq, idx) => {
-                    const now = audioCtx.currentTime + idx * 0.075;
-                    const osc = audioCtx.createOscillator();
-                    const gain = audioCtx.createGain();
-
-                    osc.type = 'sine';
-                    osc.frequency.setValueAtTime(freq, now);
-
-                    gain.gain.setValueAtTime(0.0001, now);
-                    gain.gain.exponentialRampToValueAtTime(0.08, now + 0.03);
-                    gain.gain.exponentialRampToValueAtTime(0.0001, now + 1.1);
-
-                    osc.connect(gain);
-                    gain.connect(audioCtx.destination);
-
-                    osc.start(now);
-                    osc.stop(now + 1.15);
-                });
-            } catch (e) {
-                // Gracefully ignore if browser blocks autoplay audio before gesture
-            }
-        }
-
-        document.getElementById('sound-toggle-btn').addEventListener('click', () => {
-            soundEnabled = !soundEnabled;
-            const icon = document.getElementById('sound-icon');
-            const label = document.getElementById('sound-label');
-            icon.setAttribute('data-lucide', soundEnabled ? 'volume-2' : 'volume-x');
-            label.textContent = soundEnabled ? 'Chimes On' : 'Muted';
-            lucide.createIcons();
-            if (soundEnabled) playBotanicalChime('bloom');
-        });
-
-        // --- 2. 3D Gyroscope & Cursor Parallax Tilt ---
-        const parallaxCard = document.getElementById('parallax-card');
-        const bgFloralFrame = document.getElementById('bg-floral-frame');
-        const gyroBtn = document.getElementById('gyro-toggle-btn');
-
-        function applyParallax(normX, normY) {
+        function applyTilt(normX, normY) {
             // normX, normY in range [-1, 1]
             const rotateY = normX * 5.5;
             const rotateX = -normY * 5.5;
-            parallaxCard.style.transform = `rotateX(${rotateX.toFixed(2)}deg) rotateY(${rotateY.toFixed(2)}deg)`;
-            bgFloralFrame.style.transform = `translate3d(${(-normX * 14).toFixed(1)}px, ${(-normY * 14).toFixed(1)}px, 0)`;
+            tiltCard.style.transform = `rotateX(${rotateX.toFixed(2)}deg) rotateY(${rotateY.toFixed(2)}deg)`;
+            floralBg.style.transform = `translate3d(${(-normX * 14).toFixed(1)}px, ${(-normY * 14).toFixed(1)}px, 0)`;
         }
 
         window.addEventListener('mousemove', (e) => {
-            if (window.innerWidth < 768) return;
             const normX = (e.clientX / window.innerWidth) * 2 - 1;
             const normY = (e.clientY / window.innerHeight) * 2 - 1;
-            applyParallax(normX, normY);
+            applyTilt(normX, normY);
         });
 
-        window.addEventListener('mouseleave', () => {
-            parallaxCard.style.transform = 'rotateX(0deg) rotateY(0deg)';
-            bgFloralFrame.style.transform = 'translate3d(0, 0, 0)';
+        window.addEventListener('deviceorientation', (e) => {
+            if (e.gamma === null || e.beta === null) return;
+            const normX = Math.max(-1, Math.min(1, e.gamma / 30));
+            const normY = Math.max(-1, Math.min(1, (e.beta - 45) / 30));
+            applyTilt(normX, normY);
         });
 
-        function handleDeviceOrientation(event) {
-            if (event.gamma === null || event.beta === null) return;
-            const normX = Math.max(-1, Math.min(1, event.gamma / 30));
-            const normY = Math.max(-1, Math.min(1, (event.beta - 45) / 30));
-            applyParallax(normX, normY);
-        }
-
-        if (window.DeviceOrientationEvent) {
-            gyroBtn.classList.remove('hidden');
-            gyroBtn.classList.add('inline-flex');
-            window.addEventListener('deviceorientation', handleDeviceOrientation);
-
-            gyroBtn.addEventListener('click', async () => {
-                if (typeof DeviceOrientationEvent.requestPermission === 'function') {
-                    try {
-                        const perm = await DeviceOrientationEvent.requestPermission();
-                        if (perm === 'granted') {
-                            window.addEventListener('deviceorientation', handleDeviceOrientation);
-                            document.getElementById('gyro-label').textContent = '3D Active';
-                            showToast('3D motion tilt enabled!');
-                        }
-                    } catch (err) {
-                        showToast('3D motion permission declined.');
-                    }
-                } else {
-                    document.getElementById('gyro-label').textContent = '3D Active';
-                    showToast('Move your device or cursor to experience 3D depth!');
-                }
-            });
-        }
-
-        // --- 3. Interactive Tap-to-Bloom Watercolor Flowers & Drifting Purple/White Petals ---
-        const petalCanvas = document.getElementById('petal-canvas');
-        const pCtx = petalCanvas.getContext('2d');
+        // --- Interactive Tap-to-Bloom Purple & White Flowers + Falling Petals Canvas ---
+        const canvas = document.getElementById('petal-canvas');
+        const ctx = canvas.getContext('2d');
         let petals = [];
-        let bloomedFlowers = [];
+        let blooms = [];
 
-        function resizePetalCanvas() {
-            petalCanvas.width = window.innerWidth;
-            petalCanvas.height = window.innerHeight;
+        function resizeCanvas() {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
         }
-        window.addEventListener('resize', resizePetalCanvas);
-        resizePetalCanvas();
+        window.addEventListener('resize', resizeCanvas);
+        resizeCanvas();
 
         const purpleWhitePalettes = [
-            { fill: 'rgba(233, 213, 255, 0.9)', stroke: 'rgba(147, 51, 234, 0.35)' },  // Soft Lilac
-            { fill: 'rgba(255, 255, 255, 0.95)', stroke: 'rgba(192, 132, 252, 0.45)' }, // Pearl White
-            { fill: 'rgba(216, 180, 254, 0.85)', stroke: 'rgba(126, 34, 206, 0.35)' },  // Wisteria
-            { fill: 'rgba(192, 132, 252, 0.72)', stroke: 'rgba(107, 33, 168, 0.35)' },  // Royal Orchid
-            { fill: 'rgba(243, 232, 255, 0.92)', stroke: 'rgba(168, 85, 247, 0.35)' }   // Lavender Mist
+            { fill: 'rgba(233, 213, 255, 0.9)', stroke: 'rgba(168, 85, 247, 0.45)' }, // Soft Lilac
+            { fill: 'rgba(216, 180, 254, 0.85)', stroke: 'rgba(126, 34, 206, 0.4)' },  // Orchid Purple
+            { fill: 'rgba(255, 255, 255, 0.95)', stroke: 'rgba(192, 132, 252, 0.5)' }, // Crisp White
+            { fill: 'rgba(243, 232, 255, 0.9)', stroke: 'rgba(147, 51, 234, 0.35)' },  // Pearl Lavender
+            { fill: 'rgba(192, 132, 252, 0.75)', stroke: 'rgba(107, 33, 168, 0.4)' }   // Royal Amethyst
         ];
 
         class Petal {
             constructor(burstX = null, burstY = null) {
                 this.isBurst = burstX !== null && burstY !== null;
-                this.x = this.isBurst ? burstX : Math.random() * petalCanvas.width;
-                this.y = this.isBurst ? burstY : -20 - Math.random() * petalCanvas.height;
+                this.x = this.isBurst ? burstX : Math.random() * canvas.width;
+                this.y = this.isBurst ? burstY : -20 - Math.random() * canvas.height;
                 this.size = this.isBurst ? (7 + Math.random() * 8) : (6 + Math.random() * 7);
-                this.speedY = this.isBurst ? (-4.5 + Math.random() * 7.5) : (0.65 + Math.random() * 1.25);
-                this.speedX = this.isBurst ? (-6.5 + Math.random() * 13) : (-0.55 + Math.random() * 1.1);
-                this.gravity = this.isBurst ? 0.11 : 0;
+                this.speedY = this.isBurst ? (-4.5 + Math.random() * 7) : (0.65 + Math.random() * 1.2);
+                this.speedX = this.isBurst ? (-6 + Math.random() * 12) : (-0.5 + Math.random() * 1.0);
+                this.gravity = this.isBurst ? 0.12 : 0;
                 this.rotation = Math.random() * Math.PI * 2;
                 this.spin = (Math.random() - 0.5) * 0.04;
                 this.swayPhase = Math.random() * Math.PI * 2;
@@ -958,9 +848,9 @@
                 } else {
                     this.x += this.speedX + Math.sin(this.swayPhase) * 0.45;
                     this.y += this.speedY;
-                    if (this.y > petalCanvas.height + 25) {
+                    if (this.y > canvas.height + 25) {
                         this.y = -20;
-                        this.x = Math.random() * petalCanvas.width;
+                        this.x = Math.random() * canvas.width;
                     }
                 }
                 this.rotation += this.spin;
@@ -968,74 +858,69 @@
 
             draw() {
                 if (this.alpha <= 0) return;
-                pCtx.save();
-                pCtx.globalAlpha = Math.max(0, this.alpha);
-                pCtx.translate(this.x, this.y);
-                pCtx.rotate(this.rotation);
+                ctx.save();
+                ctx.globalAlpha = Math.max(0, this.alpha);
+                ctx.translate(this.x, this.y);
+                ctx.rotate(this.rotation);
 
-                pCtx.beginPath();
-                pCtx.moveTo(0, -this.size);
-                pCtx.bezierCurveTo(this.size, -this.size, this.size * 1.1, this.size * 0.5, 0, this.size);
-                pCtx.bezierCurveTo(-this.size * 1.1, this.size * 0.5, -this.size, -this.size, 0, -this.size);
-                pCtx.fillStyle = this.palette.fill;
-                pCtx.fill();
-                pCtx.strokeStyle = this.palette.stroke;
-                pCtx.lineWidth = 0.8;
-                pCtx.stroke();
+                ctx.beginPath();
+                ctx.moveTo(0, -this.size);
+                ctx.bezierCurveTo(this.size, -this.size, this.size * 1.1, this.size * 0.5, 0, this.size);
+                ctx.bezierCurveTo(-this.size * 1.1, this.size * 0.5, -this.size, -this.size, 0, -this.size);
+                ctx.fillStyle = this.palette.fill;
+                ctx.fill();
+                ctx.strokeStyle = this.palette.stroke;
+                ctx.lineWidth = 0.8;
+                ctx.stroke();
 
-                pCtx.restore();
+                ctx.restore();
             }
         }
 
-        // Watercolor 5-Petal Blossom spawned on tap/click anywhere
-        class WatercolorBloom {
+        // Tap-to-Bloom 6-Petal Watercolor Flower Class
+        class TapBloom {
             constructor(x, y) {
                 this.x = x;
                 this.y = y;
-                this.scale = 0.1;
-                this.maxScale = 0.85 + Math.random() * 0.55;
-                this.alpha = 1;
-                this.rotation = Math.random() * Math.PI * 2;
+                this.radius = 2;
+                this.maxRadius = 24 + Math.random() * 14;
+                this.alpha = 0.95;
+                this.rotation = Math.random() * Math.PI;
                 this.isWhite = Math.random() > 0.5;
             }
 
             update() {
-                if (this.scale < this.maxScale) {
-                    this.scale += (this.maxScale - this.scale) * 0.14;
-                }
-                this.rotation += 0.006;
-                this.alpha -= 0.009;
+                this.radius += (this.maxRadius - this.radius) * 0.14;
+                this.rotation += 0.012;
+                this.alpha -= 0.011;
             }
 
             draw() {
                 if (this.alpha <= 0) return;
-                pCtx.save();
-                pCtx.globalAlpha = Math.max(0, this.alpha);
-                pCtx.translate(this.x, this.y);
-                pCtx.scale(this.scale, this.scale);
-                pCtx.rotate(this.rotation);
+                ctx.save();
+                ctx.globalAlpha = Math.max(0, this.alpha);
+                ctx.translate(this.x, this.y);
+                ctx.rotate(this.rotation);
 
-                const petalCount = 5;
+                const petalCount = 6;
                 for (let i = 0; i < petalCount; i++) {
-                    pCtx.save();
-                    pCtx.rotate((Math.PI * 2 * i) / petalCount);
-                    pCtx.beginPath();
-                    pCtx.ellipse(0, -18, 11, 18, 0, 0, Math.PI * 2);
-                    pCtx.fillStyle = this.isWhite ? 'rgba(255, 255, 255, 0.95)' : 'rgba(216, 180, 254, 0.9)';
-                    pCtx.fill();
-                    pCtx.strokeStyle = 'rgba(147, 51, 234, 0.4)';
-                    pCtx.lineWidth = 1;
-                    pCtx.stroke();
-                    pCtx.restore();
+                    ctx.rotate((Math.PI * 2) / petalCount);
+                    ctx.beginPath();
+                    ctx.ellipse(0, -this.radius * 0.55, this.radius * 0.34, this.radius * 0.58, 0, 0, Math.PI * 2);
+                    ctx.fillStyle = this.isWhite ? 'rgba(255, 255, 255, 0.95)' : 'rgba(216, 180, 254, 0.88)';
+                    ctx.fill();
+                    ctx.strokeStyle = 'rgba(147, 51, 234, 0.45)';
+                    ctx.lineWidth = 1;
+                    ctx.stroke();
                 }
 
-                // Flower center
-                pCtx.beginPath();
-                pCtx.arc(0, 0, 6.5, 0, Math.PI * 2);
-                pCtx.fillStyle = this.isWhite ? '#9333EA' : '#FFFFFF';
-                pCtx.fill();
+                // Amethyst center pistil
+                ctx.beginPath();
+                ctx.arc(0, 0, this.radius * 0.22, 0, Math.PI * 2);
+                ctx.fillStyle = this.isWhite ? '#9333EA' : '#FFFFFF';
+                ctx.fill();
 
-                pCtx.restore();
+                ctx.restore();
             }
         }
 
@@ -1043,22 +928,22 @@
             petals.push(new Petal());
         }
 
-        function spawnFlowerShower(originX = petalCanvas.width / 2, originY = petalCanvas.height * 0.4, count = 50) {
+        function spawnFlowerShower(originX = canvas.width / 2, originY = canvas.height * 0.4, count = 48) {
             for (let i = 0; i < count; i++) {
                 petals.push(new Petal(originX, originY));
             }
         }
 
         function animateCanvas() {
-            pCtx.clearRect(0, 0, petalCanvas.width, petalCanvas.height);
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
             petals = petals.filter(p => !p.isBurst || p.alpha > 0);
-            bloomedFlowers = bloomedFlowers.filter(b => b.alpha > 0);
+            blooms = blooms.filter(b => b.alpha > 0);
 
             for (const p of petals) {
                 p.update();
                 p.draw();
             }
-            for (const b of bloomedFlowers) {
+            for (const b of blooms) {
                 b.update();
                 b.draw();
             }
@@ -1066,12 +951,15 @@
         }
         animateCanvas();
 
-        // Tap anywhere on card/page (excluding buttons/inputs/scratch-canvas) to bloom a flower!
-        document.addEventListener('pointerdown', (e) => {
-            if (e.target.closest('button, input, a, #scratch-canvas, #envelope-overlay')) return;
-            bloomedFlowers.push(new WatercolorBloom(e.clientX, e.clientY));
-            spawnFlowerShower(e.clientX, e.clientY, 8);
-            playBotanicalChime('bloom');
+        // Tap anywhere on card to bloom a flower + play soft chime
+        const chimeNotes = [587.33, 659.25, 783.99, 880.00, 1046.50];
+        document.getElementById('main-invitation').addEventListener('click', (e) => {
+            if (e.target.closest('button') || e.target.closest('#scratch-container')) return;
+            blooms.push(new TapBloom(e.clientX, e.clientY));
+            for (let i = 0; i < 6; i++) petals.push(new Petal(e.clientX, e.clientY));
+            const note = chimeNotes[Math.floor(Math.random() * chimeNotes.length)];
+            playChime(note, 0.55);
+            if (navigator.vibrate) navigator.vibrate(15);
         });
 
         // --- Wax-Seal Envelope Reveal Interaction ---
@@ -1079,76 +967,71 @@
         const mainInvitation = document.getElementById('main-invitation');
         const openSealBtn = document.getElementById('open-seal-btn');
 
-        openSealBtn.addEventListener('click', () => {
+        function openInvitationCard() {
             const rect = openSealBtn.getBoundingClientRect();
-            const cx = rect.left + rect.width / 2;
-            const cy = rect.top + rect.height / 2;
-
-            playBotanicalChime('seal');
-            bloomedFlowers.push(new WatercolorBloom(cx, cy));
-            spawnFlowerShower(cx, cy, 70);
-
+            spawnFlowerShower(rect.left + rect.width / 2, rect.top + rect.height / 2, 70);
+            playCelebrationArpeggio();
             envelopeOverlay.classList.add('opened');
             mainInvitation.classList.add('revealed');
             setTimeout(() => {
                 envelopeOverlay.style.display = 'none';
-                initScratchCard();
-            }, 900);
-        });
+                initScratchCanvas();
+            }, 950);
+        }
+
+        openSealBtn.addEventListener('click', openInvitationCard);
 
         // --- Shower With Flowers Button ---
         document.getElementById('bloom-flowers-btn').addEventListener('click', (e) => {
             const rect = e.currentTarget.getBoundingClientRect();
-            playBotanicalChime('seal');
             spawnFlowerShower(rect.left + rect.width / 2, rect.top, 60);
-            showToast("Purple & white blossoms showered for Lisathma's 21st!");
+            playCelebrationArpeggio();
+            showToast("21st birthday wishes sent for Lisathma!");
         });
 
-        // --- 4. Interactive Botanical Metallic Foil Scratch-Off ---
+        // --- Interactive Metallic Silver-Lavender Scratch-Off Reveal ---
         let scratchInitialized = false;
-        function initScratchCard() {
+        function initScratchCanvas() {
             if (scratchInitialized) return;
             const scratchCanvas = document.getElementById('scratch-canvas');
-            const wrapper = document.getElementById('scratch-wrapper');
-            if (!scratchCanvas || !wrapper) return;
+            const container = document.getElementById('scratch-container');
+            if (!scratchCanvas || !container) return;
 
-            const rect = wrapper.getBoundingClientRect();
+            const rect = container.getBoundingClientRect();
             if (rect.width === 0) return;
-
             scratchInitialized = true;
+
             scratchCanvas.width = rect.width;
             scratchCanvas.height = rect.height;
             const sCtx = scratchCanvas.getContext('2d');
 
-            // Paint Silver-Lavender Metallic Foil
+            // Metallic Silver-Lavender Foil Gradient
             const grad = sCtx.createLinearGradient(0, 0, scratchCanvas.width, scratchCanvas.height);
-            grad.addColorStop(0, '#D8B4FE');
-            grad.addColorStop(0.35, '#F3E8FF');
-            grad.addColorStop(0.65, '#C084FC');
-            grad.addColorStop(1, '#DDD6FE');
+            grad.addColorStop(0, '#9333EA');
+            grad.addColorStop(0.35, '#C084FC');
+            grad.addColorStop(0.5, '#F3E8FF');
+            grad.addColorStop(0.7, '#A855F7');
+            grad.addColorStop(1, '#6B21A8');
             sCtx.fillStyle = grad;
             sCtx.fillRect(0, 0, scratchCanvas.width, scratchCanvas.height);
 
-            // Subtle Shimmer Dots
-            sCtx.fillStyle = 'rgba(255, 255, 255, 0.5)';
-            for (let i = 0; i < 40; i++) {
-                sCtx.beginPath();
-                sCtx.arc(Math.random() * scratchCanvas.width, Math.random() * scratchCanvas.height, 1.5, 0, Math.PI * 2);
-                sCtx.fill();
+            // Subtle shimmer pattern
+            sCtx.fillStyle = 'rgba(255, 255, 255, 0.22)';
+            for (let x = 0; x < scratchCanvas.width; x += 18) {
+                sCtx.fillRect(x, 0, 2, scratchCanvas.height);
             }
 
-            // Prompt Text on Foil
-            sCtx.fillStyle = '#4C1D95';
-            sCtx.font = 'bold 13px "Plus Jakarta Sans", sans-serif';
+            // Foil Prompt Text
+            sCtx.fillStyle = '#FFFFFF';
+            sCtx.font = '600 13px "Plus Jakarta Sans", sans-serif';
             sCtx.textAlign = 'center';
             sCtx.textBaseline = 'middle';
-            sCtx.fillText('✨ SCRATCH HERE TO REVEAL 21ST SURPRISE ✨', scratchCanvas.width / 2, scratchCanvas.height / 2);
+            sCtx.fillText('✨ Rub Here to Scratch & Reveal ✨', scratchCanvas.width / 2, scratchCanvas.height / 2);
 
-            let isScratching = false;
-            let revealedDone = false;
+            let isDrawing = false;
+            let revealedAnnounced = false;
 
             function scratchAt(clientX, clientY) {
-                if (revealedDone) return;
                 const cRect = scratchCanvas.getBoundingClientRect();
                 const x = clientX - cRect.left;
                 const y = clientY - cRect.top;
@@ -1158,183 +1041,152 @@
                 sCtx.arc(x, y, 22, 0, Math.PI * 2);
                 sCtx.fill();
 
-                checkScratchCompletion();
-            }
-
-            function checkScratchCompletion() {
-                if (revealedDone) return;
-                const imgData = sCtx.getImageData(0, 0, scratchCanvas.width, scratchCanvas.height).data;
-                let transparentPixels = 0;
-                const totalSampled = imgData.length / 16; // sample every 4th pixel
-                for (let i = 3; i < imgData.length; i += 16) {
-                    if (imgData[i] < 128) transparentPixels++;
-                }
-                if (transparentPixels / totalSampled > 0.45) {
-                    revealedDone = true;
-                    scratchCanvas.style.opacity = '0';
-                    scratchCanvas.style.pointerEvents = 'none';
-                    const wRect = wrapper.getBoundingClientRect();
-                    playBotanicalChime('reveal');
-                    spawnFlowerShower(wRect.left + wRect.width / 2, wRect.top + wRect.height / 2, 45);
-                    showToast("21st Garden Toast & Photo Booth unlocked!");
+                if (!revealedAnnounced) {
+                    revealedAnnounced = true;
+                    playChime(987.77, 0.5);
                 }
             }
 
-            scratchCanvas.addEventListener('pointerdown', (e) => {
-                isScratching = true;
+            scratchCanvas.addEventListener('mousedown', (e) => {
+                isDrawing = true;
                 scratchAt(e.clientX, e.clientY);
             });
-            window.addEventListener('pointermove', (e) => {
-                if (isScratching) scratchAt(e.clientX, e.clientY);
+            window.addEventListener('mouseup', () => { isDrawing = false; });
+            scratchCanvas.addEventListener('mousemove', (e) => {
+                if (isDrawing) scratchAt(e.clientX, e.clientY);
             });
-            window.addEventListener('pointerup', () => {
-                isScratching = false;
-            });
+
+            scratchCanvas.addEventListener('touchstart', (e) => {
+                isDrawing = true;
+                const t = e.touches[0];
+                scratchAt(t.clientX, t.clientY);
+            }, { passive: true });
+            scratchCanvas.addEventListener('touchmove', (e) => {
+                if (!isDrawing) return;
+                const t = e.touches[0];
+                scratchAt(t.clientX, t.clientY);
+            }, { passive: true });
+            scratchCanvas.addEventListener('touchend', () => { isDrawing = false; });
         }
 
-        // --- 5. Digital Keepsake 21st VIP Pass Generator (High-Res PNG Download) ---
-        document.getElementById('download-vip-pass-btn').addEventListener('click', () => {
+        // --- Download Personalized 21st VIP Pass PNG ---
+        document.getElementById('download-vip-btn').addEventListener('click', () => {
             const guestName = invitedGuestParam || 'Honored Guest';
-            const passNumber = 'VIP-21-' + Math.floor(100 + Math.random() * 899);
+            const passId = 'LIS21-' + Math.floor(1000 + Math.random() * 9000);
 
             const vipCanvas = document.createElement('canvas');
             vipCanvas.width = 1080;
-            vipCanvas.height = 1520;
+            vipCanvas.height = 620;
             const vCtx = vipCanvas.getContext('2d');
 
-            // 1. Pearl White & Lavender Silk Background
-            const bgGrad = vCtx.createLinearGradient(0, 0, 1080, 1520);
+            // Background Pure White & Soft Lavender Gradient
+            const bgGrad = vCtx.createLinearGradient(0, 0, 1080, 620);
             bgGrad.addColorStop(0, '#FFFFFF');
-            bgGrad.addColorStop(0.5, '#FAF5FF');
-            bgGrad.addColorStop(1, '#EDE9FE');
+            bgGrad.addColorStop(0.55, '#FAF5FF');
+            bgGrad.addColorStop(1, '#F3E8FF');
             vCtx.fillStyle = bgGrad;
-            vCtx.fillRect(0, 0, 1080, 1520);
+            vCtx.fillRect(0, 0, 1080, 620);
 
-            // Soft Decorative Watercolor Circles
-            vCtx.fillStyle = 'rgba(216, 180, 254, 0.35)';
-            vCtx.beginPath();
-            vCtx.arc(140, 180, 240, 0, Math.PI * 2);
-            vCtx.fill();
+            // Royal Purple Left Stub Panel
+            const stubGrad = vCtx.createLinearGradient(0, 0, 320, 620);
+            stubGrad.addColorStop(0, '#581C87');
+            stubGrad.addColorStop(0.5, '#7E22CE');
+            stubGrad.addColorStop(1, '#6D28D9');
+            vCtx.fillStyle = stubGrad;
+            vCtx.fillRect(0, 0, 310, 620);
 
-            vCtx.fillStyle = 'rgba(192, 132, 252, 0.25)';
-            vCtx.beginPath();
-            vCtx.arc(940, 1340, 280, 0, Math.PI * 2);
-            vCtx.fill();
-
-            // 2. Outer & Inner Royal Purple Ornamental Borders
-            vCtx.strokeStyle = '#7E22CE';
-            vCtx.lineWidth = 6;
-            vCtx.strokeRect(56, 56, 968, 1408);
-
-            vCtx.strokeStyle = '#C084FC';
-            vCtx.lineWidth = 2;
-            vCtx.strokeRect(76, 76, 928, 1368);
-
-            // 3. Top Amethyst Medallion with "21"
-            vCtx.fillStyle = '#4C1D95';
-            vCtx.beginPath();
-            vCtx.arc(540, 230, 88, 0, Math.PI * 2);
-            vCtx.fill();
-
-            vCtx.strokeStyle = '#E9D5FF';
-            vCtx.lineWidth = 4;
-            vCtx.beginPath();
-            vCtx.arc(540, 230, 76, 0, Math.PI * 2);
-            vCtx.stroke();
-
-            vCtx.fillStyle = '#FFFFFF';
-            vCtx.font = 'bold 68px "Playfair Display", Georgia, serif';
-            vCtx.textAlign = 'center';
-            vCtx.textBaseline = 'middle';
-            vCtx.fillText('21', 540, 234);
-
-            // 4. Header & Title
-            vCtx.fillStyle = '#6B21A8';
-            vCtx.font = 'bold 24px "Plus Jakarta Sans", sans-serif';
-            vCtx.fillText('OFFICIAL VIP GARDEN PASS', 540, 375);
-
-            vCtx.fillStyle = '#2E1065';
-            vCtx.font = 'bold 92px "Playfair Display", Georgia, serif';
-            vCtx.fillText('Lisathma', 540, 475);
-
-            vCtx.fillStyle = '#7E22CE';
-            vCtx.font = 'italic 46px "Cormorant Garamond", Georgia, serif';
-            vCtx.fillText("21st Birthday Garden Celebration", 540, 545);
-
-            // Divider Line
+            // Outer Decorative Border
             vCtx.strokeStyle = '#D8B4FE';
-            vCtx.lineWidth = 2;
-            vCtx.beginPath();
-            vCtx.moveTo(220, 605);
-            vCtx.lineTo(860, 605);
-            vCtx.stroke();
+            vCtx.lineWidth = 4;
+            vCtx.strokeRect(20, 20, 1040, 580);
 
-            // 5. Personalized Guest Box
-            vCtx.fillStyle = '#FFFFFF';
-            vCtx.fillRect(140, 655, 800, 190);
-            vCtx.strokeStyle = '#C084FC';
-            vCtx.lineWidth = 3;
-            vCtx.strokeRect(140, 655, 800, 190);
-
-            vCtx.fillStyle = '#7E22CE';
-            vCtx.font = 'bold 20px "Plus Jakarta Sans", sans-serif';
-            vCtx.fillText('ADMIT ONE HONORED GUEST', 540, 705);
-
-            vCtx.fillStyle = '#2E1065';
-            vCtx.font = 'bold 54px "Playfair Display", Georgia, serif';
-            vCtx.fillText(guestName, 540, 775);
-
-            // 6. Event Details Grid
-            vCtx.fillStyle = '#4C1D95';
-            vCtx.font = 'bold 22px "Plus Jakarta Sans", sans-serif';
-            vCtx.fillText('DATE & TIME', 540, 925);
-
-            vCtx.fillStyle = '#1E1B4B';
-            vCtx.font = 'bold 38px "Playfair Display", Georgia, serif';
-            vCtx.fillText('Saturday, December 12, 2026', 540, 975);
-
-            vCtx.fillStyle = '#6B21A8';
-            vCtx.font = '600 30px "Plus Jakarta Sans", sans-serif';
-            vCtx.fillText('12:00 PM (Noon) Garden Lunch', 540, 1025);
-
-            vCtx.fillStyle = '#4C1D95';
-            vCtx.font = 'bold 22px "Plus Jakarta Sans", sans-serif';
-            vCtx.fillText('VENUE', 540, 1110);
-
-            vCtx.fillStyle = '#1E1B4B';
-            vCtx.font = 'bold 38px "Playfair Display", Georgia, serif';
-            vCtx.fillText('Our Home', 540, 1160);
-
-            // 7. Perforated Ticket Stub Line & Pass ID
+            // Perforated Ticket Divider Line
             vCtx.setLineDash([12, 10]);
-            vCtx.strokeStyle = '#A855F7';
+            vCtx.strokeStyle = '#E9D5FF';
             vCtx.lineWidth = 3;
             vCtx.beginPath();
-            vCtx.moveTo(100, 1245);
-            vCtx.lineTo(980, 1245);
+            vCtx.moveTo(310, 30);
+            vCtx.lineTo(310, 590);
             vCtx.stroke();
             vCtx.setLineDash([]);
 
-            vCtx.fillStyle = '#6B21A8';
-            vCtx.font = 'bold 24px monospace';
-            vCtx.fillText(`PASS ID: ${passNumber}  •  THEME: PURPLE & WHITE`, 540, 1315);
+            // Left Stub "21" Crest
+            vCtx.strokeStyle = 'rgba(255,255,255,0.45)';
+            vCtx.lineWidth = 3;
+            vCtx.beginPath();
+            vCtx.arc(155, 230, 82, 0, Math.PI * 2);
+            vCtx.stroke();
 
+            vCtx.fillStyle = '#E9D5FF';
+            vCtx.font = '600 18px "Plus Jakarta Sans", sans-serif';
+            vCtx.textAlign = 'center';
+            vCtx.fillText('MILESTONE', 155, 195);
+
+            vCtx.fillStyle = '#FFFFFF';
+            vCtx.font = '700 84px "Playfair Display", serif';
+            vCtx.fillText('21', 155, 265);
+
+            vCtx.fillStyle = '#F3E8FF';
+            vCtx.font = '600 16px "Plus Jakarta Sans", sans-serif';
+            vCtx.fillText('VIP PASS', 155, 355);
+
+            vCtx.fillStyle = '#D8B4FE';
+            vCtx.font = '500 15px monospace';
+            vCtx.fillText(passId, 155, 535);
+
+            // Right Ticket Main Details
+            vCtx.textAlign = 'left';
             vCtx.fillStyle = '#7E22CE';
-            vCtx.font = 'italic 28px "Cormorant Garamond", Georgia, serif';
-            vCtx.fillText('"Twenty-One Years in Full Bloom"', 540, 1375);
+            vCtx.font = '700 18px "Plus Jakarta Sans", sans-serif';
+            vCtx.fillText("LISATHMA'S 21ST BIRTHDAY CELEBRATION", 365, 95);
 
-            // Trigger PNG Download
-            const dataUrl = vipCanvas.toDataURL('image/png');
+            vCtx.fillStyle = '#1E1B2E';
+            vCtx.font = '700 54px "Playfair Display", serif';
+            vCtx.fillText('Admit One VIP Guest', 365, 165);
+
+            // Guest Name Box
+            vCtx.fillStyle = '#F3E8FF';
+            vCtx.fillRect(365, 205, 645, 95);
+            vCtx.strokeStyle = '#C084FC';
+            vCtx.lineWidth = 2;
+            vCtx.strokeRect(365, 205, 645, 95);
+
+            vCtx.fillStyle = '#6B21A8';
+            vCtx.font = '700 14px "Plus Jakarta Sans", sans-serif';
+            vCtx.fillText('PREPARED FOR', 390, 235);
+
+            vCtx.fillStyle = '#1E1B2E';
+            vCtx.font = '700 36px "Playfair Display", serif';
+            vCtx.fillText(guestName, 390, 280);
+
+            // Event Grid Info
+            vCtx.fillStyle = '#7E22CE';
+            vCtx.font = '700 14px "Plus Jakarta Sans", sans-serif';
+            vCtx.fillText('DATE', 365, 365);
+            vCtx.fillText('TIME', 625, 365);
+            vCtx.fillText('VENUE', 845, 365);
+
+            vCtx.fillStyle = '#1E1B2E';
+            vCtx.font = '700 24px "Plus Jakarta Sans", sans-serif';
+            vCtx.fillText('Sat, Dec 12, 2026', 365, 402);
+            vCtx.fillText('12:00 PM (Noon)', 625, 402);
+            vCtx.fillText('Our Home', 845, 402);
+
+            // Bottom Footer Note (Home Celebration, no theme text)
+            vCtx.fillStyle = '#64748B';
+            vCtx.font = 'italic 22px "Cormorant Garamond", serif';
+            vCtx.fillText('Hosted with love at Our Home • Cake cutting & celebratory lunch at noon', 365, 535);
+
+            // Trigger Download
             const link = document.createElement('a');
-            link.href = dataUrl;
             link.download = `Lisathma_21st_VIP_Pass_${guestName.replace(/\s+/g, '_')}.png`;
+            link.href = vipCanvas.toDataURL('image/png');
             document.body.appendChild(link);
             link.click();
             document.body.removeChild(link);
 
-            playBotanicalChime('reveal');
-            spawnFlowerShower(petalCanvas.width / 2, petalCanvas.height * 0.65, 45);
-            showToast(`Downloaded 21st VIP Pass for ${guestName}!`);
+            playCelebrationArpeggio();
+            showToast(`21st VIP Pass downloaded for ${guestName}!`);
         });
 
         // --- Live Countdown Timer to Dec 12, 2026 at 12:00 PM ---
@@ -1365,12 +1217,13 @@
         updateCountdown();
         setInterval(updateCountdown, 1000);
 
-        // --- Google Maps & .ICS Phone Calendar ---
+        // --- View Location on Google Maps ---
         document.getElementById('maps-btn').addEventListener('click', () => {
             showToast("Opening Google Maps directions to Our Home...");
-            window.open('https://maps.google.com/?q=Our+Home', '_blank', 'noopener,noreferrer');
+            window.open(VENUE_MAPS_URL, '_blank', 'noopener,noreferrer');
         });
 
+        // --- Download .ICS Calendar File ---
         document.getElementById('download-ics-btn').addEventListener('click', () => {
             const icsContent = [
                 'BEGIN:VCALENDAR',
@@ -1379,9 +1232,9 @@
                 'BEGIN:VEVENT',
                 'DTSTART:20261212T120000',
                 'DTEND:20261212T160000',
-                "SUMMARY:Lisathma's 21st Birthday Garden Party",
-                'LOCATION:Our Home',
-                "DESCRIPTION:Celebrate Lisathma turning 21 at noon at Our Home!",
+                "SUMMARY:Lisathma's 21st Birthday Celebration",
+                `LOCATION:Our Home (${VENUE_MAPS_URL})`,
+                `DESCRIPTION:Join us at noon at Our Home to celebrate Lisathma's 21st Birthday! Directions: ${VENUE_MAPS_URL}`,
                 'END:VEVENT',
                 'END:VCALENDAR'
             ].join('\r\n');
@@ -1395,9 +1248,10 @@
             link.click();
             document.body.removeChild(link);
             URL.revokeObjectURL(url);
-            showToast("Saved Dec 12 (21st Birthday) to your calendar!");
+            showToast("Saved Dec 12 event to your calendar!");
         });
 
+        // --- Share Link Button ---
         function copyTextToClipboard(text) {
             const temp = document.createElement('input');
             temp.value = text;
@@ -1408,20 +1262,23 @@
         }
 
         document.getElementById('copy-invite-btn').addEventListener('click', () => {
-            copyTextToClipboard(window.location.href);
-            showToast("21st Birthday invitation link copied!");
+            const shareUrl = invitedGuestParam
+                ? `${HOSTED_INVITE_URL}?to=${encodeURIComponent(invitedGuestParam)}`
+                : HOSTED_INVITE_URL;
+            copyTextToClipboard(shareUrl);
+            showToast("Invitation link copied!");
         });
 
-        // --- Visitor Access Tracking (Firestore + GitHub Pages LocalStorage/Webhook Fallback) ---
+        // --- Visitor Access Tracking (Firestore + Static Hosting Fallback) ---
         let visitRecords = [];
         const LOCAL_STORAGE_KEY = 'lisathma_21st_access_logs_v1';
         const appId = typeof __app_id !== 'undefined' ? __app_id : 'lisathma-21st-bday-2026';
 
         function getVisitorFingerprint() {
-            let vid = localStorage.getItem('lisathma_21_visitor_id');
+            let vid = localStorage.getItem('lisathma_visitor_id');
             if (!vid) {
-                vid = 'v21_' + Math.random().toString(36).substring(2, 11);
-                localStorage.setItem('lisathma_21_visitor_id', vid);
+                vid = 'v_' + Math.random().toString(36).substring(2, 11);
+                localStorage.setItem('lisathma_visitor_id', vid);
             }
             return vid;
         }
@@ -1462,8 +1319,11 @@
 
         function renderHostDashboard() {
             const sorted = [...visitRecords].sort((a, b) => new Date(b.timestamp) - new Date(a.timestamp));
+
             const namedSet = new Set(
-                sorted.map(v => (v.guestLabel || '').trim()).filter(label => label && label !== 'Direct Visitor')
+                sorted
+                    .map(v => (v.guestLabel || '').trim())
+                    .filter(label => label && label !== 'Direct Visitor')
             );
             const deviceSet = new Set(sorted.map(v => v.visitorUid));
 
@@ -1509,7 +1369,7 @@
                 timestamp: new Date().toISOString()
             };
 
-            const sessionFlag = `logged_21st_visit_${appId}_${visitEntry.guestLabel}`;
+            const sessionFlag = `logged_visit_${appId}_${visitEntry.guestLabel}`;
             const alreadyLoggedThisSession = sessionStorage.getItem(sessionFlag);
 
             if (!alreadyLoggedThisSession && window.CUSTOM_TRACKING_WEBHOOK) {
@@ -1611,12 +1471,7 @@
             hostDashboard.classList.add('hidden');
         });
 
-        // --- Custom Friend Link & WhatsApp Share ---
-        function buildFriendInviteUrl(name) {
-            const baseUrl = window.location.origin + window.location.pathname;
-            return `${baseUrl}?to=${encodeURIComponent(name)}`;
-        }
-
+        // --- Custom Friend Link & WhatsApp Generator ---
         document.getElementById('generate-friend-link-btn').addEventListener('click', () => {
             const input = document.getElementById('friend-name-input');
             const name = input.value.trim();
@@ -1625,24 +1480,14 @@
                 input.focus();
                 return;
             }
-            const customUrl = buildFriendInviteUrl(name);
+            const customUrl = `${HOSTED_INVITE_URL}?to=${encodeURIComponent(name)}`;
             copyTextToClipboard(customUrl);
-            document.getElementById('generated-url-text').textContent = customUrl;
-            document.getElementById('generated-link-preview').classList.remove('hidden');
-            showToast(`Personal 21st link for ${name} copied!`);
-        });
 
-        document.getElementById('whatsapp-friend-btn').addEventListener('click', () => {
-            const input = document.getElementById('friend-name-input');
-            const name = input.value.trim();
-            if (!name) {
-                showToast("Type a friend's name first!");
-                input.focus();
-                return;
-            }
-            const customUrl = buildFriendInviteUrl(name);
-            const msg = `Hi ${name}! You're warmly invited to Lisathma's 21st Birthday Garden Party on Saturday, Dec 12 at 12:00 PM (Noon) at Our Home. Open your floral invite & 21st VIP Pass here: ${customUrl}`;
-            window.open(`https://wa.me/?text=${encodeURIComponent(msg)}`, '_blank', 'noopener,noreferrer');
+            document.getElementById('generated-url-text').textContent = customUrl;
+            const waText = `Hi ${name}! You're warmly invited to Lisathma's 21st Birthday Celebration on Saturday, Dec 12 at 12:00 PM (Noon) at Our Home. Open your personal invitation here: ${customUrl}`;
+            document.getElementById('whatsapp-share-link').href = `https://wa.me/?text=${encodeURIComponent(waText)}`;
+            document.getElementById('generated-link-preview').classList.remove('hidden');
+            showToast(`Personal link for ${name} copied!`);
         });
 
         // --- CSV & JSON Export ---
@@ -1677,8 +1522,11 @@
 
         document.getElementById('export-json-btn').addEventListener('click', () => {
             const payload = {
-                event: "Lisathma's 21st Birthday Garden Party",
+                event: "Lisathma's 21st Birthday Celebration",
                 date: "2026-12-12T12:00:00",
+                venue: "Our Home",
+                mapsUrl: VENUE_MAPS_URL,
+                hostedUrl: HOSTED_INVITE_URL,
                 exportedAt: new Date().toISOString(),
                 totalVisits: visitRecords.length,
                 visits: visitRecords
