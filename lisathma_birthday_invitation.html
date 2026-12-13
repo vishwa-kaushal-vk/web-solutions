@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lisathma's 21st Birthday Celebration | Dec 12, 2026</title>
+    <title>Lisathma's 21st Birthday Celebration | Dec 19, 2026</title>
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Google Fonts: Cormorant Garamond, Playfair Display & Plus Jakarta Sans -->
@@ -1168,14 +1168,14 @@
 
             vCtx.fillStyle = '#1E1B2E';
             vCtx.font = '700 24px "Plus Jakarta Sans", sans-serif';
-            vCtx.fillText('Sat, Dec 12, 2026', 365, 402);
-            vCtx.fillText('12:00 PM (Noon)', 625, 402);
-            vCtx.fillText('Our Home', 845, 402);
+            vCtx.fillText('Sat, Dec 19 2026', 365, 402);
+            vCtx.fillText('7:30 PM (Night)', 625, 402);
+            vCtx.fillText('Sudu Mama\'s Home', 845, 402);
 
             // Bottom Footer Note (Home Celebration, no theme text)
             vCtx.fillStyle = '#64748B';
             vCtx.font = 'italic 22px "Cormorant Garamond", serif';
-            vCtx.fillText('Hosted with love at Our Home • Cake cutting & celebratory lunch at noon', 365, 535);
+            vCtx.fillText('Hosted with love at Sudu Mama\'s Home • Cake cutting & celebratory dinner at 7:30 PM', 365, 535);
 
             // Trigger Download
             const link = document.createElement('a');
@@ -1189,8 +1189,8 @@
             showToast(`21st VIP Pass downloaded for ${guestName}!`);
         });
 
-        // --- Live Countdown Timer to Dec 12, 2026 at 12:00 PM ---
-        const targetTime = new Date('December 12, 2026 12:00:00').getTime();
+        // --- Live Countdown Timer to Dec 19, 2026 at 7:30 PM ---
+        const targetTime = new Date('December 19, 2026 19:30:00').getTime();
 
         function updateCountdown() {
             const now = Date.now();
@@ -1230,11 +1230,11 @@
                 'VERSION:2.0',
                 'PRODID:-//Lisathma 21st Birthday Invitation//EN',
                 'BEGIN:VEVENT',
-                'DTSTART:20261212T120000',
-                'DTEND:20261212T160000',
+                'DTSTART:20261219T193000',
+                'DTEND:20261219T233000',
                 "SUMMARY:Lisathma's 21st Birthday Celebration",
-                `LOCATION:Our Home (${VENUE_MAPS_URL})`,
-                `DESCRIPTION:Join us at noon at Our Home to celebrate Lisathma's 21st Birthday! Directions: ${VENUE_MAPS_URL}`,
+                `LOCATION:Sudu Mama's Home (${VENUE_MAPS_URL})`,
+                `DESCRIPTION:Join us at 7:30 PM at Sudu Mama's Home to celebrate Lisathma's 21st Birthday! Directions: ${VENUE_MAPS_URL}`,
                 'END:VEVENT',
                 'END:VCALENDAR'
             ].join('\r\n');
@@ -1243,12 +1243,12 @@
             const url = URL.createObjectURL(blob);
             const link = document.createElement('a');
             link.href = url;
-            link.download = 'Lisathma_21st_Birthday_Dec12.ics';
+            link.download = 'Lisathma_21st_Birthday_Dec19.ics';
             document.body.appendChild(link);
             link.click();
             document.body.removeChild(link);
             URL.revokeObjectURL(url);
-            showToast("Saved Dec 12 event to your calendar!");
+            showToast("Saved Dec 19 event to your calendar!");
         });
 
         // --- Share Link Button ---
@@ -1484,7 +1484,7 @@
             copyTextToClipboard(customUrl);
 
             document.getElementById('generated-url-text').textContent = customUrl;
-            const waText = `Hi ${name}! You're warmly invited to Lisathma's 21st Birthday Celebration on Saturday, Dec 12 at 12:00 PM (Noon) at Our Home. Open your personal invitation here: ${customUrl}`;
+            const waText = `Hi ${name}! You're warmly invited to Lisathma's 21st Birthday Celebration on Saturday, Dec 19 at 7:30 PM (Night) at Sudu Mama's Home. Open your personal invitation here: ${customUrl}`;
             document.getElementById('whatsapp-share-link').href = `https://wa.me/?text=${encodeURIComponent(waText)}`;
             document.getElementById('generated-link-preview').classList.remove('hidden');
             showToast(`Personal link for ${name} copied!`);
@@ -1523,8 +1523,8 @@
         document.getElementById('export-json-btn').addEventListener('click', () => {
             const payload = {
                 event: "Lisathma's 21st Birthday Celebration",
-                date: "2026-12-12T12:00:00",
-                venue: "Our Home",
+                date: "2026-12-19T19:30:00",
+                venue: "Sudu Mama's Home",
                 mapsUrl: VENUE_MAPS_URL,
                 hostedUrl: HOSTED_INVITE_URL,
                 exportedAt: new Date().toISOString(),
